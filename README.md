@@ -7,9 +7,9 @@
 ------------------- 
 
 ip_repo_aes_decry =
-
+-
 folder have 
-- 
+-
 1) AES Decryption + AXI IP folder and 
 1) Zync board implementation folder
 
@@ -17,9 +17,9 @@ folder have
 --------------------
 
 ip_repo_aes_enc  =
-
-folder have (((((( OLD )))))
 -
+folder have (((((( OLD )))))
+--
 1) AES Encryption IP folder
 
 ---------------------
