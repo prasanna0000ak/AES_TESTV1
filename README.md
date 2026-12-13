@@ -28,5 +28,5 @@ zcu104_joint_aes_MAINN   =
 -
 folder have 
 
-1)joint Decryption + Encryption Ip and .xsa file 
+1) joint Decryption + Encryption Ip and .xsa file 
 
