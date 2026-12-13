@@ -9,7 +9,7 @@
 ip_repo_aes_decry =
 -
 folder have 
--
+
 1) AES Decryption + AXI IP folder and 
 1) Zync board implementation folder
 
@@ -19,14 +19,14 @@ folder have
 ip_repo_aes_enc  =
 -
 folder have (((((( OLD )))))
---
+
 1) AES Encryption IP folder
 
 ---------------------
 
 zcu104_joint_aes_MAINN   =
-
-folder have 
 -
+folder have 
+
 1)joint Decryption + Encryption Ip and .xsa file 
 
