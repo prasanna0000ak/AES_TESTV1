@@ -1,0 +1,33 @@
+{
+   "ActiveEmotionalView":"Default View",
+   "Default View_ScaleFactor":"0.714793",
+   "Default View_TopLeft":"0,-774",
+   "ExpandedHierarchyInLayout":"",
+   "guistr":"# # String gsaved with Nlview 7.5.8 2022-09-21 7111 VDI=41 GEI=38 GUI=JA:10.0 TLS
+#  -string -flagsOSRD
+preplace inst zynq_ultra_ps_e_0 -pg 1 -lvl 2 -x 640 -y -120 -defaultsOSRD
+preplace inst aes_axi_lite_0 -pg 1 -lvl 1 -x 190 -y -190 -defaultsOSRD
+preplace inst aes_decrypt_axi_0 -pg 1 -lvl 1 -x 190 -y -330 -defaultsOSRD
+preplace inst axi_bram_ctrl_0 -pg 1 -lvl 1 -x 190 -y -470 -defaultsOSRD
+preplace inst ps8_0_axi_periph -pg 1 -lvl 4 -x 1510 -y -250 -defaultsOSRD
+preplace inst rst_ps8_0_100M -pg 1 -lvl 3 -x 1150 -y -10 -defaultsOSRD
+preplace inst axi_bram_ctrl_0_bram -pg 1 -lvl 2 -x 640 -y -480 -defaultsOSRD
+preplace netloc zynq_ultra_ps_e_0_pl_clk0 1 0 4 30 -110 340 0 960 -130 1350
+preplace netloc zynq_ultra_ps_e_0_pl_resetn0 1 2 1 940 -110n
+preplace netloc rst_ps8_0_100M_peripheral_aresetn 1 0 4 50 -30 330J 100 NJ 100 1360
+preplace netloc zynq_ultra_ps_e_0_M_AXI_HPM0_FPD 1 2 2 NJ -150 1330
+preplace netloc ps8_0_axi_periph_M00_AXI 1 0 5 40 -20 NJ -20 950J -120 1350J -50 1670
+preplace netloc ps8_0_axi_periph_M01_AXI 1 0 5 20 90 NJ 90 NJ 90 NJ 90 1680
+preplace netloc axi_bram_ctrl_0_BRAM_PORTA 1 1 1 340J -490n
+preplace netloc axi_bram_ctrl_0_BRAM_PORTB 1 1 1 340 -470n
+preplace netloc ps8_0_axi_periph_M02_AXI 1 0 5 10 -10 NJ -10 970J -110 1330J -60 1660
+preplace netloc zynq_ultra_ps_e_0_M_AXI_HPM1_FPD 1 2 2 950 -140 1340J
+levelinfo -pg 1 -10 190 640 1150 1510 1700
+pagesize -pg 1 -db -bbox -sgen -10 -550 1700 180
+"
+}
+{
+   "da_axi4_cnt":"4",
+   "da_bram_cntlr_cnt":"2",
+   "da_zynq_ultra_ps_e_cnt":"1"
+}
