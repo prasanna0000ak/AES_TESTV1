@@ -1,0 +1,341 @@
+
+*** Running vivado
+    with args -log zcu104_aes_hw_aes_decrypt_axi_0_0.vds -m64 -product Vivado -mode batch -messageDb vivado.pb -notrace -source zcu104_aes_hw_aes_decrypt_axi_0_0.tcl
+
+
+****** Vivado v2023.2 (64-bit)
+  **** SW Build 4029153 on Fri Oct 13 20:13:54 MDT 2023
+  **** IP Build 4028589 on Sat Oct 14 00:45:43 MDT 2023
+  **** SharedData Build 4025554 on Tue Oct 10 17:18:54 MDT 2023
+    ** Copyright 1986-2022 Xilinx, Inc. All Rights Reserved.
+    ** Copyright 2022-2023 Advanced Micro Devices, Inc. All Rights Reserved.
+
+source zcu104_aes_hw_aes_decrypt_axi_0_0.tcl -notrace
+create_project: Time (s): cpu = 00:00:06 ; elapsed = 00:00:06 . Memory (MB): peak = 1323.418 ; gain = 0.027 ; free physical = 239 ; free virtual = 5883
+INFO: [IP_Flow 19-234] Refreshing IP repositories
+INFO: [IP_Flow 19-1700] Loaded user IP repository '/home/prasanna/ip_repo'.
+INFO: [IP_Flow 19-2313] Loaded Vivado IP repository '/home/prasanna/Xilinx_Vivado/Vivado/2023.2/data/ip'.
+INFO: [IP_Flow 19-6924] IPCACHE: Running cache check for IP inst: zcu104_aes_hw_aes_decrypt_axi_0_0
+Command: synth_design -top zcu104_aes_hw_aes_decrypt_axi_0_0 -part xczu7ev-ffvc1156-2-e -incremental_mode off -mode out_of_context
+Starting synth_design
+Attempting to get a license for feature 'Synthesis' and/or device 'xczu7ev'
+INFO: [Common 17-349] Got license for feature 'Synthesis' and/or device 'xczu7ev'
+INFO: [Device 21-403] Loading part xczu7ev-ffvc1156-2-e
+INFO: [Synth 8-7079] Multithreading enabled for synth_design using a maximum of 4 processes.
+INFO: [Synth 8-7078] Launching helper process for spawning children vivado processes
+INFO: [Synth 8-7075] Helper process launched with PID 23599
+---------------------------------------------------------------------------------
+Starting RTL Elaboration : Time (s): cpu = 00:00:03 ; elapsed = 00:00:04 . Memory (MB): peak = 2673.000 ; gain = 290.777 ; free physical = 128 ; free virtual = 4446
+---------------------------------------------------------------------------------
+INFO: [Synth 8-6157] synthesizing module 'zcu104_aes_hw_aes_decrypt_axi_0_0' [/home/prasanna/Xilinx_workspa/___MAIN___/Zync_board/Zync_board.gen/sources_1/bd/zcu104_aes_hw/ip/zcu104_aes_hw_aes_decrypt_axi_0_0/synth/zcu104_aes_hw_aes_decrypt_axi_0_0.v:53]
+INFO: [Synth 8-6157] synthesizing module 'aes_decrypt_axi' [/home/prasanna/Xilinx_workspa/___MAIN___/Zync_board/Zync_board.gen/sources_1/bd/zcu104_aes_hw/ipshared/84c6/src/aes_decrypt_axi.v:10]
+INFO: [Synth 8-6157] synthesizing module 'aes_decrypt_axi_S00_AXI' [/home/prasanna/Xilinx_workspa/___MAIN___/Zync_board/Zync_board.gen/sources_1/bd/zcu104_aes_hw/ipshared/84c6/src/aes_decrypt_axi_S00_AXI.v:18]
+INFO: [Synth 8-6157] synthesizing module 'aes_inv_cipher' [/home/prasanna/Xilinx_workspa/___MAIN___/Zync_board/Zync_board.gen/sources_1/bd/zcu104_aes_hw/ipshared/84c6/src/aes_inv_cipher.v:17]
+INFO: [Synth 8-6157] synthesizing module 'key_expansion' [/home/prasanna/Xilinx_workspa/___MAIN___/Zync_board/Zync_board.gen/sources_1/bd/zcu104_aes_hw/ipshared/84c6/src/key_expansion.v:13]
+INFO: [Synth 8-226] default block is never used [/home/prasanna/Xilinx_workspa/___MAIN___/Zync_board/Zync_board.gen/sources_1/bd/zcu104_aes_hw/ipshared/84c6/src/key_expansion.v:24]
+INFO: [Synth 8-6155] done synthesizing module 'key_expansion' (0#1) [/home/prasanna/Xilinx_workspa/___MAIN___/Zync_board/Zync_board.gen/sources_1/bd/zcu104_aes_hw/ipshared/84c6/src/key_expansion.v:13]
+INFO: [Synth 8-6157] synthesizing module 'inv_shift_rows' [/home/prasanna/Xilinx_workspa/___MAIN___/Zync_board/Zync_board.gen/sources_1/bd/zcu104_aes_hw/ipshared/84c6/src/inv_shift_rows.v:25]
+INFO: [Synth 8-6155] done synthesizing module 'inv_shift_rows' (0#1) [/home/prasanna/Xilinx_workspa/___MAIN___/Zync_board/Zync_board.gen/sources_1/bd/zcu104_aes_hw/ipshared/84c6/src/inv_shift_rows.v:25]
+INFO: [Synth 8-6157] synthesizing module 'inv_sub_bytes' [/home/prasanna/Xilinx_workspa/___MAIN___/Zync_board/Zync_board.gen/sources_1/bd/zcu104_aes_hw/ipshared/84c6/src/inv_sub_bytes.v:11]
+INFO: [Synth 8-226] default block is never used [/home/prasanna/Xilinx_workspa/___MAIN___/Zync_board/Zync_board.gen/sources_1/bd/zcu104_aes_hw/ipshared/84c6/src/inv_sub_bytes.v:20]
+INFO: [Synth 8-6155] done synthesizing module 'inv_sub_bytes' (0#1) [/home/prasanna/Xilinx_workspa/___MAIN___/Zync_board/Zync_board.gen/sources_1/bd/zcu104_aes_hw/ipshared/84c6/src/inv_sub_bytes.v:11]
+INFO: [Synth 8-6157] synthesizing module 'inv_mix_columns' [/home/prasanna/Xilinx_workspa/___MAIN___/Zync_board/Zync_board.gen/sources_1/bd/zcu104_aes_hw/ipshared/84c6/src/inv_mix_columns.v:19]
+INFO: [Synth 8-6155] done synthesizing module 'inv_mix_columns' (0#1) [/home/prasanna/Xilinx_workspa/___MAIN___/Zync_board/Zync_board.gen/sources_1/bd/zcu104_aes_hw/ipshared/84c6/src/inv_mix_columns.v:19]
+INFO: [Synth 8-6155] done synthesizing module 'aes_inv_cipher' (0#1) [/home/prasanna/Xilinx_workspa/___MAIN___/Zync_board/Zync_board.gen/sources_1/bd/zcu104_aes_hw/ipshared/84c6/src/aes_inv_cipher.v:17]
+INFO: [Synth 8-226] default block is never used [/home/prasanna/Xilinx_workspa/___MAIN___/Zync_board/Zync_board.gen/sources_1/bd/zcu104_aes_hw/ipshared/84c6/src/aes_decrypt_axi_S00_AXI.v:326]
+INFO: [Synth 8-6155] done synthesizing module 'aes_decrypt_axi_S00_AXI' (0#1) [/home/prasanna/Xilinx_workspa/___MAIN___/Zync_board/Zync_board.gen/sources_1/bd/zcu104_aes_hw/ipshared/84c6/src/aes_decrypt_axi_S00_AXI.v:18]
+INFO: [Synth 8-6155] done synthesizing module 'aes_decrypt_axi' (0#1) [/home/prasanna/Xilinx_workspa/___MAIN___/Zync_board/Zync_board.gen/sources_1/bd/zcu104_aes_hw/ipshared/84c6/src/aes_decrypt_axi.v:10]
+INFO: [Synth 8-6155] done synthesizing module 'zcu104_aes_hw_aes_decrypt_axi_0_0' (0#1) [/home/prasanna/Xilinx_workspa/___MAIN___/Zync_board/Zync_board.gen/sources_1/bd/zcu104_aes_hw/ip/zcu104_aes_hw_aes_decrypt_axi_0_0/synth/zcu104_aes_hw_aes_decrypt_axi_0_0.v:53]
+WARNING: [Synth 8-7129] Port S_AXI_AWPROT[2] in module aes_decrypt_axi_S00_AXI is either unconnected or has no load
+WARNING: [Synth 8-7129] Port S_AXI_AWPROT[1] in module aes_decrypt_axi_S00_AXI is either unconnected or has no load
+WARNING: [Synth 8-7129] Port S_AXI_AWPROT[0] in module aes_decrypt_axi_S00_AXI is either unconnected or has no load
+WARNING: [Synth 8-7129] Port S_AXI_ARPROT[2] in module aes_decrypt_axi_S00_AXI is either unconnected or has no load
+WARNING: [Synth 8-7129] Port S_AXI_ARPROT[1] in module aes_decrypt_axi_S00_AXI is either unconnected or has no load
+WARNING: [Synth 8-7129] Port S_AXI_ARPROT[0] in module aes_decrypt_axi_S00_AXI is either unconnected or has no load
+---------------------------------------------------------------------------------
+Finished RTL Elaboration : Time (s): cpu = 00:00:05 ; elapsed = 00:00:06 . Memory (MB): peak = 2771.969 ; gain = 389.746 ; free physical = 513 ; free virtual = 4325
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Handling Custom Attributes
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Handling Custom Attributes : Time (s): cpu = 00:00:05 ; elapsed = 00:00:06 . Memory (MB): peak = 2783.844 ; gain = 401.621 ; free physical = 553 ; free virtual = 4321
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished RTL Optimization Phase 1 : Time (s): cpu = 00:00:05 ; elapsed = 00:00:06 . Memory (MB): peak = 2783.844 ; gain = 401.621 ; free physical = 553 ; free virtual = 4321
+---------------------------------------------------------------------------------
+Netlist sorting complete. Time (s): cpu = 00:00:00.02 ; elapsed = 00:00:00.02 . Memory (MB): peak = 2783.844 ; gain = 0.000 ; free physical = 558 ; free virtual = 4320
+INFO: [Project 1-570] Preparing netlist for logic optimization
+
+Processing XDC Constraints
+Initializing timing engine
+Completed Processing XDC Constraints
+
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 2893.750 ; gain = 0.000 ; free physical = 521 ; free virtual = 4299
+INFO: [Project 1-111] Unisim Transformation Summary:
+No Unisim elements were transformed.
+
+Constraint Validation Runtime : Time (s): cpu = 00:00:00.04 ; elapsed = 00:00:00.02 . Memory (MB): peak = 2911.562 ; gain = 17.777 ; free physical = 522 ; free virtual = 4301
+INFO: [Designutils 20-5008] Incremental synthesis strategy off
+---------------------------------------------------------------------------------
+Finished Constraint Validation : Time (s): cpu = 00:00:11 ; elapsed = 00:00:11 . Memory (MB): peak = 2911.562 ; gain = 529.340 ; free physical = 523 ; free virtual = 4307
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Loading Part and Timing Information
+---------------------------------------------------------------------------------
+Loading part: xczu7ev-ffvc1156-2-e
+INFO: [Synth 8-6742] Reading net delay rules and data
+---------------------------------------------------------------------------------
+Finished Loading Part and Timing Information : Time (s): cpu = 00:00:11 ; elapsed = 00:00:11 . Memory (MB): peak = 2911.562 ; gain = 529.340 ; free physical = 523 ; free virtual = 4307
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Applying 'set_property' XDC Constraints
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished applying 'set_property' XDC Constraints : Time (s): cpu = 00:00:11 ; elapsed = 00:00:11 . Memory (MB): peak = 2911.562 ; gain = 529.340 ; free physical = 523 ; free virtual = 4307
+---------------------------------------------------------------------------------
+INFO: [Synth 8-802] inferred FSM for state register 'state_reg' in module 'aes_inv_cipher'
+---------------------------------------------------------------------------------------------------
+                   State |                     New Encoding |                Previous Encoding 
+---------------------------------------------------------------------------------------------------
+              STATE_IDLE |                              000 |                              000
+           STATE_FWD_KEY |                              001 |                              001
+           STATE_PRE_DEC |                              010 |                              010
+             STATE_ROUND |                              011 |                              011
+             STATE_FINAL |                              100 |                              100
+              STATE_DONE |                              101 |                              101
+---------------------------------------------------------------------------------------------------
+INFO: [Synth 8-3354] encoded FSM with state register 'state_reg' using encoding 'sequential' in module 'aes_inv_cipher'
+---------------------------------------------------------------------------------
+Finished RTL Optimization Phase 2 : Time (s): cpu = 00:00:12 ; elapsed = 00:00:12 . Memory (MB): peak = 2911.562 ; gain = 529.340 ; free physical = 513 ; free virtual = 4300
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start RTL Component Statistics 
+---------------------------------------------------------------------------------
+Detailed RTL Component Info : 
++---Adders : 
+	   2 Input    4 Bit       Adders := 2     
++---XORs : 
+	   2 Input    128 Bit         XORs := 2     
+	   2 Input     32 Bit         XORs := 9     
+	   2 Input      8 Bit         XORs := 71    
+	   8 Input      8 Bit         XORs := 14    
+	   9 Input      8 Bit         XORs := 2     
++---Registers : 
+	              128 Bit    Registers := 4     
+	               32 Bit    Registers := 14    
+	                6 Bit    Registers := 2     
+	                4 Bit    Registers := 2     
+	                2 Bit    Registers := 2     
+	                1 Bit    Registers := 11    
++---Muxes : 
+	   2 Input  128 Bit        Muxes := 1     
+	   6 Input  128 Bit        Muxes := 2     
+	   2 Input   32 Bit        Muxes := 9     
+	  12 Input   32 Bit        Muxes := 8     
+	   2 Input    6 Bit        Muxes := 1     
+	   2 Input    4 Bit        Muxes := 2     
+	   6 Input    4 Bit        Muxes := 1     
+	   6 Input    3 Bit        Muxes := 1     
+	   2 Input    1 Bit        Muxes := 18    
+	   6 Input    1 Bit        Muxes := 10    
+	  12 Input    1 Bit        Muxes := 1     
+---------------------------------------------------------------------------------
+Finished RTL Component Statistics 
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Part Resource Summary
+---------------------------------------------------------------------------------
+Part Resources:
+DSPs: 1728 (col length:144)
+BRAMs: 624 (col length: RAMB18 144 RAMB36 72)
+---------------------------------------------------------------------------------
+Finished Part Resource Summary
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Cross Boundary and Area Optimization
+---------------------------------------------------------------------------------
+WARNING: [Synth 8-7080] Parallel synthesis criteria is not met
+WARNING: [Synth 8-7129] Port s00_axi_awprot[2] in module zcu104_aes_hw_aes_decrypt_axi_0_0 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port s00_axi_awprot[1] in module zcu104_aes_hw_aes_decrypt_axi_0_0 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port s00_axi_awprot[0] in module zcu104_aes_hw_aes_decrypt_axi_0_0 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port s00_axi_arprot[2] in module zcu104_aes_hw_aes_decrypt_axi_0_0 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port s00_axi_arprot[1] in module zcu104_aes_hw_aes_decrypt_axi_0_0 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port s00_axi_arprot[0] in module zcu104_aes_hw_aes_decrypt_axi_0_0 is either unconnected or has no load
+---------------------------------------------------------------------------------
+Finished Cross Boundary and Area Optimization : Time (s): cpu = 00:00:27 ; elapsed = 00:00:28 . Memory (MB): peak = 2911.562 ; gain = 529.340 ; free physical = 412 ; free virtual = 4196
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start ROM, RAM, DSP, Shift Register and Retiming Reporting
+---------------------------------------------------------------------------------
+
+ROM: Preliminary Mapping Report
++--------------+------------+---------------+----------------+
+|Module Name   | RTL Object | Depth x Width | Implemented As | 
++--------------+------------+---------------+----------------+
+|key_expansion | sbox       | 256x8         | LUT            | 
+|key_expansion | sbox       | 256x8         | LUT            | 
+|key_expansion | sbox       | 256x8         | LUT            | 
+|key_expansion | sbox       | 256x8         | LUT            | 
+|key_expansion | sbox       | 256x8         | LUT            | 
+|key_expansion | sbox       | 256x8         | LUT            | 
+|key_expansion | sbox       | 256x8         | LUT            | 
+|key_expansion | sbox       | 256x8         | LUT            | 
+|inv_sub_bytes | inv_sbox   | 256x8         | LUT            | 
+|inv_sub_bytes | inv_sbox   | 256x8         | LUT            | 
+|inv_sub_bytes | inv_sbox   | 256x8         | LUT            | 
+|inv_sub_bytes | inv_sbox   | 256x8         | LUT            | 
+|inv_sub_bytes | inv_sbox   | 256x8         | LUT            | 
+|inv_sub_bytes | inv_sbox   | 256x8         | LUT            | 
+|inv_sub_bytes | inv_sbox   | 256x8         | LUT            | 
+|inv_sub_bytes | inv_sbox   | 256x8         | LUT            | 
+|inv_sub_bytes | inv_sbox   | 256x8         | LUT            | 
+|inv_sub_bytes | inv_sbox   | 256x8         | LUT            | 
+|inv_sub_bytes | inv_sbox   | 256x8         | LUT            | 
+|inv_sub_bytes | inv_sbox   | 256x8         | LUT            | 
+|inv_sub_bytes | inv_sbox   | 256x8         | LUT            | 
+|inv_sub_bytes | inv_sbox   | 256x8         | LUT            | 
+|inv_sub_bytes | inv_sbox   | 256x8         | LUT            | 
+|inv_sub_bytes | inv_sbox   | 256x8         | LUT            | 
+|key_expansion | sbox       | 256x8         | LUT            | 
+|key_expansion | sbox       | 256x8         | LUT            | 
+|key_expansion | sbox       | 256x8         | LUT            | 
+|key_expansion | sbox       | 256x8         | LUT            | 
+|key_expansion | sbox       | 256x8         | LUT            | 
+|inv_sub_bytes | inv_sbox   | 256x8         | LUT            | 
+|inv_sub_bytes | inv_sbox   | 256x8         | LUT            | 
+|inv_sub_bytes | inv_sbox   | 256x8         | LUT            | 
+|inv_sub_bytes | inv_sbox   | 256x8         | LUT            | 
+|inv_sub_bytes | inv_sbox   | 256x8         | LUT            | 
+|inv_sub_bytes | inv_sbox   | 256x8         | LUT            | 
+|inv_sub_bytes | inv_sbox   | 256x8         | LUT            | 
+|inv_sub_bytes | inv_sbox   | 256x8         | LUT            | 
+|inv_sub_bytes | inv_sbox   | 256x8         | LUT            | 
+|inv_sub_bytes | inv_sbox   | 256x8         | LUT            | 
++--------------+------------+---------------+----------------+
+
+---------------------------------------------------------------------------------
+Finished ROM, RAM, DSP, Shift Register and Retiming Reporting
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Applying XDC Timing Constraints
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Applying XDC Timing Constraints : Time (s): cpu = 00:00:35 ; elapsed = 00:00:36 . Memory (MB): peak = 3346.195 ; gain = 963.973 ; free physical = 131 ; free virtual = 3807
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Timing Optimization
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Timing Optimization : Time (s): cpu = 00:00:35 ; elapsed = 00:00:36 . Memory (MB): peak = 3348.195 ; gain = 965.973 ; free physical = 131 ; free virtual = 3807
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Technology Mapping
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Technology Mapping : Time (s): cpu = 00:00:35 ; elapsed = 00:00:37 . Memory (MB): peak = 3367.227 ; gain = 985.004 ; free physical = 250 ; free virtual = 3797
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start IO Insertion
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Flattening Before IO Insertion
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Flattening Before IO Insertion
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Final Netlist Cleanup
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Final Netlist Cleanup
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished IO Insertion : Time (s): cpu = 00:00:39 ; elapsed = 00:00:40 . Memory (MB): peak = 3377.133 ; gain = 994.910 ; free physical = 221 ; free virtual = 3768
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Renaming Generated Instances
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Renaming Generated Instances : Time (s): cpu = 00:00:39 ; elapsed = 00:00:41 . Memory (MB): peak = 3377.133 ; gain = 994.910 ; free physical = 221 ; free virtual = 3769
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Rebuilding User Hierarchy
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Rebuilding User Hierarchy : Time (s): cpu = 00:00:39 ; elapsed = 00:00:41 . Memory (MB): peak = 3377.133 ; gain = 994.910 ; free physical = 221 ; free virtual = 3769
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Renaming Generated Ports
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Renaming Generated Ports : Time (s): cpu = 00:00:39 ; elapsed = 00:00:41 . Memory (MB): peak = 3377.133 ; gain = 994.910 ; free physical = 221 ; free virtual = 3769
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Handling Custom Attributes
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Handling Custom Attributes : Time (s): cpu = 00:00:39 ; elapsed = 00:00:41 . Memory (MB): peak = 3377.133 ; gain = 994.910 ; free physical = 221 ; free virtual = 3769
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Renaming Generated Nets
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Renaming Generated Nets : Time (s): cpu = 00:00:39 ; elapsed = 00:00:41 . Memory (MB): peak = 3377.133 ; gain = 994.910 ; free physical = 221 ; free virtual = 3769
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Writing Synthesis Report
+---------------------------------------------------------------------------------
+
+Report BlackBoxes: 
++-+--------------+----------+
+| |BlackBox name |Instances |
++-+--------------+----------+
++-+--------------+----------+
+
+Report Cell Usage: 
++------+------+------+
+|      |Cell  |Count |
++------+------+------+
+|1     |LUT1  |     1|
+|2     |LUT2  |    80|
+|3     |LUT3  |    63|
+|4     |LUT4  |   200|
+|5     |LUT5  |   317|
+|6     |LUT6  |  1193|
+|7     |MUXF7 |   384|
+|8     |MUXF8 |   152|
+|9     |FDCE  |   521|
+|10    |FDRE  |   469|
++------+------+------+
+---------------------------------------------------------------------------------
+Finished Writing Synthesis Report : Time (s): cpu = 00:00:39 ; elapsed = 00:00:41 . Memory (MB): peak = 3377.133 ; gain = 994.910 ; free physical = 217 ; free virtual = 3765
+---------------------------------------------------------------------------------
+Synthesis finished with 0 errors, 0 critical warnings and 7 warnings.
+Synthesis Optimization Runtime : Time (s): cpu = 00:00:38 ; elapsed = 00:00:39 . Memory (MB): peak = 3377.133 ; gain = 867.191 ; free physical = 216 ; free virtual = 3764
+Synthesis Optimization Complete : Time (s): cpu = 00:00:39 ; elapsed = 00:00:41 . Memory (MB): peak = 3377.141 ; gain = 994.910 ; free physical = 216 ; free virtual = 3764
+INFO: [Project 1-571] Translating synthesized netlist
+Netlist sorting complete. Time (s): cpu = 00:00:00.02 ; elapsed = 00:00:00.02 . Memory (MB): peak = 3388.102 ; gain = 0.000 ; free physical = 474 ; free virtual = 4031
+INFO: [Netlist 29-17] Analyzing 536 Unisim elements for replacement
+INFO: [Netlist 29-28] Unisim Transformation completed in 0 CPU seconds
+INFO: [Project 1-570] Preparing netlist for logic optimization
+INFO: [Opt 31-138] Pushed 0 inverter(s) to 0 load pin(s).
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.01 . Memory (MB): peak = 3435.961 ; gain = 0.000 ; free physical = 460 ; free virtual = 4023
+INFO: [Project 1-111] Unisim Transformation Summary:
+No Unisim elements were transformed.
+
+Synth Design complete | Checksum: e26f388f
+INFO: [Common 17-83] Releasing license: Synthesis
+41 Infos, 13 Warnings, 0 Critical Warnings and 0 Errors encountered.
+synth_design completed successfully
+synth_design: Time (s): cpu = 00:00:47 ; elapsed = 00:00:47 . Memory (MB): peak = 3435.996 ; gain = 2105.641 ; free physical = 464 ; free virtual = 4027
+INFO: [Common 17-2834] synth_design peak Physical Memory [PSS] (MB): overall = 2770.701; main = 2461.504; forked = 376.054
+INFO: [Common 17-2834] synth_design peak Virtual Memory [VSS] (MB): overall = 4358.508; main = 3435.965; forked = 991.277
+Write ShapeDB Complete: Time (s): cpu = 00:00:00.01 ; elapsed = 00:00:00 . Memory (MB): peak = 3459.973 ; gain = 0.000 ; free physical = 463 ; free virtual = 4027
+INFO: [Common 17-1381] The checkpoint '/home/prasanna/Xilinx_workspa/___MAIN___/Zync_board/Zync_board.runs/zcu104_aes_hw_aes_decrypt_axi_0_0_synth_1/zcu104_aes_hw_aes_decrypt_axi_0_0.dcp' has been generated.
+INFO: [Coretcl 2-1648] Added synthesis output to IP cache for IP zcu104_aes_hw_aes_decrypt_axi_0_0, cache-ID = 2a678de2a441e52b
+INFO: [Coretcl 2-1174] Renamed 5 cell refs.
+Write ShapeDB Complete: Time (s): cpu = 00:00:00.01 ; elapsed = 00:00:00 . Memory (MB): peak = 3459.973 ; gain = 0.000 ; free physical = 463 ; free virtual = 3993
+INFO: [Common 17-1381] The checkpoint '/home/prasanna/Xilinx_workspa/___MAIN___/Zync_board/Zync_board.runs/zcu104_aes_hw_aes_decrypt_axi_0_0_synth_1/zcu104_aes_hw_aes_decrypt_axi_0_0.dcp' has been generated.
+INFO: [runtcl-4] Executing : report_utilization -file zcu104_aes_hw_aes_decrypt_axi_0_0_utilization_synth.rpt -pb zcu104_aes_hw_aes_decrypt_axi_0_0_utilization_synth.pb
+INFO: [Common 17-206] Exiting Vivado at Sat Nov 28 13:42:54 2026...

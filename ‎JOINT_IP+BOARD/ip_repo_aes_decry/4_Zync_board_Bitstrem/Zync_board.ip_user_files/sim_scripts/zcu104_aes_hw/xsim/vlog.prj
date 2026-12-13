@@ -1,0 +1,21 @@
+verilog xil_defaultlib --include "/home/prasanna/Xilinx_Vivado/Vivado/2023.2/data/xilinx_vip/include" --include "../../../../Zync_board.gen/sources_1/bd/zcu104_aes_hw/ipshared/ec67/hdl" --include "../../../../Zync_board.gen/sources_1/bd/zcu104_aes_hw/ipshared/2fcd/hdl" \
+"../../../bd/zcu104_aes_hw/ip/zcu104_aes_hw_zynq_ultra_ps_e_0_0/sim/zcu104_aes_hw_zynq_ultra_ps_e_0_0_vip_wrapper.v" \
+"../../../bd/zcu104_aes_hw/ipshared/84c6/src/aes_decrypt_axi_S00_AXI.v" \
+"../../../bd/zcu104_aes_hw/ipshared/84c6/src/aes_inv_cipher.v" \
+"../../../bd/zcu104_aes_hw/ipshared/84c6/src/inv_mix_columns.v" \
+"../../../bd/zcu104_aes_hw/ipshared/84c6/src/inv_shift_rows.v" \
+"../../../bd/zcu104_aes_hw/ipshared/84c6/src/inv_sub_bytes.v" \
+"../../../bd/zcu104_aes_hw/ipshared/84c6/src/key_expansion.v" \
+"../../../bd/zcu104_aes_hw/ipshared/84c6/src/aes_decrypt_axi.v" \
+"../../../bd/zcu104_aes_hw/ip/zcu104_aes_hw_aes_decrypt_axi_0_0/sim/zcu104_aes_hw_aes_decrypt_axi_0_0.v" \
+"../../../bd/zcu104_aes_hw/ip/zcu104_aes_hw_xbar_0/sim/zcu104_aes_hw_xbar_0.v" \
+"../../../bd/zcu104_aes_hw/ip/zcu104_aes_hw_auto_ds_0/sim/zcu104_aes_hw_auto_ds_0.v" \
+"../../../bd/zcu104_aes_hw/ip/zcu104_aes_hw_auto_pc_0/sim/zcu104_aes_hw_auto_pc_0.v" \
+"../../../bd/zcu104_aes_hw/ip/zcu104_aes_hw_auto_ds_1/sim/zcu104_aes_hw_auto_ds_1.v" \
+"../../../bd/zcu104_aes_hw/ip/zcu104_aes_hw_auto_pc_1/sim/zcu104_aes_hw_auto_pc_1.v" \
+"../../../bd/zcu104_aes_hw/sim/zcu104_aes_hw.v" \
+
+verilog xil_defaultlib "glbl.v"
+
+# Do not sort compile order
+nosort

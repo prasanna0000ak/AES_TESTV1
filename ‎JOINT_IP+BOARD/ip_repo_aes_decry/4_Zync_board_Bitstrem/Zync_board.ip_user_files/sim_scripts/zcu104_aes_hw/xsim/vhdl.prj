@@ -1,0 +1,5 @@
+vhdl xil_defaultlib  \
+"../../../bd/zcu104_aes_hw/ip/zcu104_aes_hw_rst_ps8_0_100M_0/sim/zcu104_aes_hw_rst_ps8_0_100M_0.vhd" \
+
+# Do not sort compile order
+nosort

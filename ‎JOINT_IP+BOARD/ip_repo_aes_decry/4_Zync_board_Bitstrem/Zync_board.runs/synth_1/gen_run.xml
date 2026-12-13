@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<GenRun Id="synth_1" LaunchPart="xczu7ev-ffvc1156-2-e" LaunchTime="1795854017">
+  <File Type="RDS-DCP" Name="zcu104_aes_hw_wrapper.dcp"/>
+  <File Type="RDS-UTIL-PB" Name="zcu104_aes_hw_wrapper_utilization_synth.pb"/>
+  <File Type="PA-TCL" Name="zcu104_aes_hw_wrapper.tcl"/>
+  <File Type="RDS-UTIL" Name="zcu104_aes_hw_wrapper_utilization_synth.rpt"/>
+  <File Type="REPORTS-TCL" Name="zcu104_aes_hw_wrapper_reports.tcl"/>
+  <File Type="RDS-RDS" Name="zcu104_aes_hw_wrapper.vds"/>
+  <FileSet Name="sources" Type="DesignSrcs" RelSrcDir="$PSRCDIR/sources_1" RelGenDir="$PGENDIR/sources_1">
+    <Filter Type="Srcs"/>
+    <File Path="$PSRCDIR/sources_1/bd/zcu104_aes_hw/zcu104_aes_hw.bd">
+      <FileInfo>
+        <Attr Name="UsedIn" Val="synthesis"/>
+        <Attr Name="UsedIn" Val="implementation"/>
+        <Attr Name="UsedIn" Val="simulation"/>
+      </FileInfo>
+    </File>
+    <File Path="$PGENDIR/sources_1/bd/zcu104_aes_hw/hdl/zcu104_aes_hw_wrapper.v">
+      <FileInfo>
+        <Attr Name="UsedIn" Val="synthesis"/>
+        <Attr Name="UsedIn" Val="implementation"/>
+        <Attr Name="UsedIn" Val="simulation"/>
+      </FileInfo>
+    </File>
+    <Config>
+      <Option Name="DesignMode" Val="RTL"/>
+      <Option Name="TopModule" Val="zcu104_aes_hw_wrapper"/>
+      <Option Name="TopAutoSet" Val="TRUE"/>
+    </Config>
+  </FileSet>
+  <FileSet Name="constrs_in" Type="Constrs" RelSrcDir="$PSRCDIR/constrs_1" RelGenDir="$PGENDIR/constrs_1">
+    <Filter Type="Constrs"/>
+    <Config>
+      <Option Name="ConstrsType" Val="XDC"/>
+    </Config>
+  </FileSet>
+  <FileSet Name="utils" Type="Utils" RelSrcDir="$PSRCDIR/utils_1" RelGenDir="$PGENDIR/utils_1">
+    <Filter Type="Utils"/>
+    <Config>
+      <Option Name="TopAutoSet" Val="TRUE"/>
+    </Config>
+  </FileSet>
+  <Strategy Version="1" Minor="2">
+    <StratHandle Name="Vivado Synthesis Defaults" Flow="Vivado Synthesis 2023"/>
+    <Step Id="synth_design"/>
+  </Strategy>
+  <BlockFileSet Type="BlockSrcs" Name="zcu104_aes_hw_xbar_0"/>
+  <BlockFileSet Type="BlockSrcs" Name="zcu104_aes_hw_auto_ds_0"/>
+  <BlockFileSet Type="BlockSrcs" Name="zcu104_aes_hw_aes_decrypt_axi_0_0"/>
+  <BlockFileSet Type="BlockSrcs" Name="zcu104_aes_hw_auto_pc_1"/>
+  <BlockFileSet Type="BlockSrcs" Name="zcu104_aes_hw_zynq_ultra_ps_e_0_0"/>
+  <BlockFileSet Type="BlockSrcs" Name="zcu104_aes_hw_rst_ps8_0_100M_0"/>
+  <BlockFileSet Type="BlockSrcs" Name="zcu104_aes_hw_auto_ds_1"/>
+  <BlockFileSet Type="BlockSrcs" Name="zcu104_aes_hw_auto_pc_0"/>
+</GenRun>
