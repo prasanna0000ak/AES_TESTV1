@@ -1,5 +1,0 @@
-<?xml version="1.0"?>
-<ProcessHandle Version="1" Minor="0">
-    <Process Command="vivado" Owner="prasanna" Host="prasanna-Aspire-A715-42G" Pid="55706" HostCore="12" HostMemory="6913256">
-    </Process>
-</ProcessHandle>

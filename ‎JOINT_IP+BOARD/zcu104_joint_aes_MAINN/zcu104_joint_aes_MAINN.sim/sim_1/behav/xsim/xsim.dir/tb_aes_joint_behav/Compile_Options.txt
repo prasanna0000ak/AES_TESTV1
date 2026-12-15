@@ -1,1 +1,0 @@
---incr --debug "typical" --relax --mt "8" -L "xil_defaultlib" -L "xilinx_vip" -L "unisims_ver" -L "unimacro_ver" -L "secureip" -L "xpm" --snapshot "tb_aes_joint_behav" "xil_defaultlib.tb_aes_joint" "xil_defaultlib.glbl" -log "elaborate.log" 

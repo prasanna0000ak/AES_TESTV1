@@ -1,7 +1,0 @@
-Running: xsim.dir/tb_aes_joint_behav/xsimk -simmode gui -wdb tb_aes_joint_behav.wdb -simrunnum 0 -socket 43255
-Design successfully loaded
-Design Loading Memory Usage: 24700 KB (Peak: 25120 KB)
-Design Loading CPU Usage: 150 ms
-Simulation completed
-Simulation Memory Usage: 110796 KB (Peak: 163968 KB)
-Simulation CPU Usage: 160 ms
