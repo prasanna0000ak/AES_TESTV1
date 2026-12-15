@@ -1,0 +1,426 @@
+#-----------------------------------------------------------
+# Vivado v2023.2 (64-bit)
+# SW Build 4029153 on Fri Oct 13 20:13:54 MDT 2023
+# IP Build 4028589 on Sat Oct 14 00:45:43 MDT 2023
+# SharedData Build 4025554 on Tue Oct 10 17:18:54 MDT 2023
+# Start of session at: Tue Dec 15 12:01:15 2026
+# Process ID: 33036
+# Current directory: /home/prasanna/Xilinx_workspa/ENCYR_DECRYP_AES/zcu104_joint_aes_MAINN/zcu104_joint_aes_MAINN.runs/synth_1
+# Command line: vivado -log joint_aes_bd_wrapper.vds -product Vivado -mode batch -messageDb vivado.pb -notrace -source joint_aes_bd_wrapper.tcl
+# Log file: /home/prasanna/Xilinx_workspa/ENCYR_DECRYP_AES/zcu104_joint_aes_MAINN/zcu104_joint_aes_MAINN.runs/synth_1/joint_aes_bd_wrapper.vds
+# Journal file: /home/prasanna/Xilinx_workspa/ENCYR_DECRYP_AES/zcu104_joint_aes_MAINN/zcu104_joint_aes_MAINN.runs/synth_1/vivado.jou
+# Running On: prasanna-Aspire-A715-42G, OS: Linux, CPU Frequency: 3169.039 MHz, CPU Physical cores: 12, Host memory: 7079 MB
+#-----------------------------------------------------------
+source joint_aes_bd_wrapper.tcl -notrace
+create_project: Time (s): cpu = 00:00:06 ; elapsed = 00:00:06 . Memory (MB): peak = 1318.777 ; gain = 0.027 ; free physical = 1893 ; free virtual = 5849
+INFO: [IP_Flow 19-234] Refreshing IP repositories
+INFO: [IP_Flow 19-1700] Loaded user IP repository '/home/prasanna/ip_repo'.
+INFO: [IP_Flow 19-2313] Loaded Vivado IP repository '/home/prasanna/Xilinx_Vivado/Vivado/2023.2/data/ip'.
+Command: read_checkpoint -auto_incremental -incremental /home/prasanna/Xilinx_workspa/ENCYR_DECRYP_AES/zcu104_joint_aes_MAINN/zcu104_joint_aes_MAINN.srcs/utils_1/imports/synth_1/joint_aes_bd_wrapper.dcp
+INFO: [Vivado 12-5825] Read reference checkpoint from /home/prasanna/Xilinx_workspa/ENCYR_DECRYP_AES/zcu104_joint_aes_MAINN/zcu104_joint_aes_MAINN.srcs/utils_1/imports/synth_1/joint_aes_bd_wrapper.dcp for incremental synthesis
+INFO: [Vivado 12-7989] Please ensure there are no constraint changes
+Command: synth_design -top joint_aes_bd_wrapper -part xczu7ev-ffvc1156-2-e
+Starting synth_design
+Attempting to get a license for feature 'Synthesis' and/or device 'xczu7ev'
+INFO: [Common 17-349] Got license for feature 'Synthesis' and/or device 'xczu7ev'
+INFO: [Device 21-403] Loading part xczu7ev-ffvc1156-2-e
+INFO: [Designutils 20-5440] No compile time benefit to using incremental synthesis; A full resynthesis will be run
+INFO: [Designutils 20-4379] Flow is switching to default flow due to incremental criteria not met. If you would like to alter this behaviour and have the flow terminate instead, please set the following parameter config_implementation {autoIncr.Synth.RejectBehavior Terminate}
+INFO: [Synth 8-7079] Multithreading enabled for synth_design using a maximum of 4 processes.
+INFO: [Synth 8-7078] Launching helper process for spawning children vivado processes
+INFO: [Synth 8-7075] Helper process launched with PID 33099
+---------------------------------------------------------------------------------
+Starting RTL Elaboration : Time (s): cpu = 00:00:03 ; elapsed = 00:00:04 . Memory (MB): peak = 2696.352 ; gain = 290.691 ; free physical = 137 ; free virtual = 4272
+---------------------------------------------------------------------------------
+INFO: [Synth 8-6157] synthesizing module 'joint_aes_bd_wrapper' [/home/prasanna/Xilinx_workspa/ENCYR_DECRYP_AES/zcu104_joint_aes_MAINN/zcu104_joint_aes_MAINN.gen/sources_1/bd/joint_aes_bd/hdl/joint_aes_bd_wrapper.v:13]
+INFO: [Synth 8-6157] synthesizing module 'joint_aes_bd' [/home/prasanna/Xilinx_workspa/ENCYR_DECRYP_AES/zcu104_joint_aes_MAINN/zcu104_joint_aes_MAINN.gen/sources_1/bd/joint_aes_bd/synth/joint_aes_bd.v:13]
+INFO: [Synth 8-6157] synthesizing module 'joint_aes_bd_aes_axi_lite_0_0' [/home/prasanna/Xilinx_workspa/ENCYR_DECRYP_AES/zcu104_joint_aes_MAINN/zcu104_joint_aes_MAINN.runs/synth_1/.Xil/Vivado-33036-prasanna-Aspire-A715-42G/realtime/joint_aes_bd_aes_axi_lite_0_0_stub.v:6]
+INFO: [Synth 8-6155] done synthesizing module 'joint_aes_bd_aes_axi_lite_0_0' (0#1) [/home/prasanna/Xilinx_workspa/ENCYR_DECRYP_AES/zcu104_joint_aes_MAINN/zcu104_joint_aes_MAINN.runs/synth_1/.Xil/Vivado-33036-prasanna-Aspire-A715-42G/realtime/joint_aes_bd_aes_axi_lite_0_0_stub.v:6]
+WARNING: [Synth 8-7071] port 'plaintext' of module 'joint_aes_bd_aes_axi_lite_0_0' is unconnected for instance 'aes_axi_lite_0' [/home/prasanna/Xilinx_workspa/ENCYR_DECRYP_AES/zcu104_joint_aes_MAINN/zcu104_joint_aes_MAINN.gen/sources_1/bd/joint_aes_bd/synth/joint_aes_bd.v:180]
+WARNING: [Synth 8-7071] port 'key' of module 'joint_aes_bd_aes_axi_lite_0_0' is unconnected for instance 'aes_axi_lite_0' [/home/prasanna/Xilinx_workspa/ENCYR_DECRYP_AES/zcu104_joint_aes_MAINN/zcu104_joint_aes_MAINN.gen/sources_1/bd/joint_aes_bd/synth/joint_aes_bd.v:180]
+WARNING: [Synth 8-7071] port 'start' of module 'joint_aes_bd_aes_axi_lite_0_0' is unconnected for instance 'aes_axi_lite_0' [/home/prasanna/Xilinx_workspa/ENCYR_DECRYP_AES/zcu104_joint_aes_MAINN/zcu104_joint_aes_MAINN.gen/sources_1/bd/joint_aes_bd/synth/joint_aes_bd.v:180]
+WARNING: [Synth 8-7023] instance 'aes_axi_lite_0' of module 'joint_aes_bd_aes_axi_lite_0_0' has 22 connections declared, but only 19 given [/home/prasanna/Xilinx_workspa/ENCYR_DECRYP_AES/zcu104_joint_aes_MAINN/zcu104_joint_aes_MAINN.gen/sources_1/bd/joint_aes_bd/synth/joint_aes_bd.v:180]
+INFO: [Synth 8-6157] synthesizing module 'joint_aes_bd_aes_decrypt_axi_0_0' [/home/prasanna/Xilinx_workspa/ENCYR_DECRYP_AES/zcu104_joint_aes_MAINN/zcu104_joint_aes_MAINN.runs/synth_1/.Xil/Vivado-33036-prasanna-Aspire-A715-42G/realtime/joint_aes_bd_aes_decrypt_axi_0_0_stub.v:6]
+INFO: [Synth 8-6155] done synthesizing module 'joint_aes_bd_aes_decrypt_axi_0_0' (0#1) [/home/prasanna/Xilinx_workspa/ENCYR_DECRYP_AES/zcu104_joint_aes_MAINN/zcu104_joint_aes_MAINN.runs/synth_1/.Xil/Vivado-33036-prasanna-Aspire-A715-42G/realtime/joint_aes_bd_aes_decrypt_axi_0_0_stub.v:6]
+INFO: [Synth 8-6157] synthesizing module 'joint_aes_bd_axi_bram_ctrl_0_0' [/home/prasanna/Xilinx_workspa/ENCYR_DECRYP_AES/zcu104_joint_aes_MAINN/zcu104_joint_aes_MAINN.runs/synth_1/.Xil/Vivado-33036-prasanna-Aspire-A715-42G/realtime/joint_aes_bd_axi_bram_ctrl_0_0_stub.v:6]
+INFO: [Synth 8-6155] done synthesizing module 'joint_aes_bd_axi_bram_ctrl_0_0' (0#1) [/home/prasanna/Xilinx_workspa/ENCYR_DECRYP_AES/zcu104_joint_aes_MAINN/zcu104_joint_aes_MAINN.runs/synth_1/.Xil/Vivado-33036-prasanna-Aspire-A715-42G/realtime/joint_aes_bd_axi_bram_ctrl_0_0_stub.v:6]
+INFO: [Synth 8-6157] synthesizing module 'joint_aes_bd_axi_bram_ctrl_0_bram_0' [/home/prasanna/Xilinx_workspa/ENCYR_DECRYP_AES/zcu104_joint_aes_MAINN/zcu104_joint_aes_MAINN.runs/synth_1/.Xil/Vivado-33036-prasanna-Aspire-A715-42G/realtime/joint_aes_bd_axi_bram_ctrl_0_bram_0_stub.v:6]
+INFO: [Synth 8-6155] done synthesizing module 'joint_aes_bd_axi_bram_ctrl_0_bram_0' (0#1) [/home/prasanna/Xilinx_workspa/ENCYR_DECRYP_AES/zcu104_joint_aes_MAINN/zcu104_joint_aes_MAINN.runs/synth_1/.Xil/Vivado-33036-prasanna-Aspire-A715-42G/realtime/joint_aes_bd_axi_bram_ctrl_0_bram_0_stub.v:6]
+WARNING: [Synth 8-7071] port 'rsta_busy' of module 'joint_aes_bd_axi_bram_ctrl_0_bram_0' is unconnected for instance 'axi_bram_ctrl_0_bram' [/home/prasanna/Xilinx_workspa/ENCYR_DECRYP_AES/zcu104_joint_aes_MAINN/zcu104_joint_aes_MAINN.gen/sources_1/bd/joint_aes_bd/synth/joint_aes_bd.v:270]
+WARNING: [Synth 8-7071] port 'rstb_busy' of module 'joint_aes_bd_axi_bram_ctrl_0_bram_0' is unconnected for instance 'axi_bram_ctrl_0_bram' [/home/prasanna/Xilinx_workspa/ENCYR_DECRYP_AES/zcu104_joint_aes_MAINN/zcu104_joint_aes_MAINN.gen/sources_1/bd/joint_aes_bd/synth/joint_aes_bd.v:270]
+WARNING: [Synth 8-7023] instance 'axi_bram_ctrl_0_bram' of module 'joint_aes_bd_axi_bram_ctrl_0_bram_0' has 16 connections declared, but only 14 given [/home/prasanna/Xilinx_workspa/ENCYR_DECRYP_AES/zcu104_joint_aes_MAINN/zcu104_joint_aes_MAINN.gen/sources_1/bd/joint_aes_bd/synth/joint_aes_bd.v:270]
+INFO: [Synth 8-6157] synthesizing module 'joint_aes_bd_ps8_0_axi_periph_0' [/home/prasanna/Xilinx_workspa/ENCYR_DECRYP_AES/zcu104_joint_aes_MAINN/zcu104_joint_aes_MAINN.gen/sources_1/bd/joint_aes_bd/synth/joint_aes_bd.v:536]
+INFO: [Synth 8-6157] synthesizing module 'm00_couplers_imp_16NZLLA' [/home/prasanna/Xilinx_workspa/ENCYR_DECRYP_AES/zcu104_joint_aes_MAINN/zcu104_joint_aes_MAINN.gen/sources_1/bd/joint_aes_bd/synth/joint_aes_bd.v:1790]
+INFO: [Synth 8-6157] synthesizing module 'joint_aes_bd_auto_ds_0' [/home/prasanna/Xilinx_workspa/ENCYR_DECRYP_AES/zcu104_joint_aes_MAINN/zcu104_joint_aes_MAINN.runs/synth_1/.Xil/Vivado-33036-prasanna-Aspire-A715-42G/realtime/joint_aes_bd_auto_ds_0_stub.v:6]
+INFO: [Synth 8-6155] done synthesizing module 'joint_aes_bd_auto_ds_0' (0#1) [/home/prasanna/Xilinx_workspa/ENCYR_DECRYP_AES/zcu104_joint_aes_MAINN/zcu104_joint_aes_MAINN.runs/synth_1/.Xil/Vivado-33036-prasanna-Aspire-A715-42G/realtime/joint_aes_bd_auto_ds_0_stub.v:6]
+INFO: [Synth 8-6157] synthesizing module 'joint_aes_bd_auto_pc_0' [/home/prasanna/Xilinx_workspa/ENCYR_DECRYP_AES/zcu104_joint_aes_MAINN/zcu104_joint_aes_MAINN.runs/synth_1/.Xil/Vivado-33036-prasanna-Aspire-A715-42G/realtime/joint_aes_bd_auto_pc_0_stub.v:6]
+INFO: [Synth 8-6155] done synthesizing module 'joint_aes_bd_auto_pc_0' (0#1) [/home/prasanna/Xilinx_workspa/ENCYR_DECRYP_AES/zcu104_joint_aes_MAINN/zcu104_joint_aes_MAINN.runs/synth_1/.Xil/Vivado-33036-prasanna-Aspire-A715-42G/realtime/joint_aes_bd_auto_pc_0_stub.v:6]
+WARNING: [Synth 8-7071] port 'm_axi_awprot' of module 'joint_aes_bd_auto_pc_0' is unconnected for instance 'auto_pc' [/home/prasanna/Xilinx_workspa/ENCYR_DECRYP_AES/zcu104_joint_aes_MAINN/zcu104_joint_aes_MAINN.gen/sources_1/bd/joint_aes_bd/synth/joint_aes_bd.v:2141]
+WARNING: [Synth 8-7071] port 'm_axi_arprot' of module 'joint_aes_bd_auto_pc_0' is unconnected for instance 'auto_pc' [/home/prasanna/Xilinx_workspa/ENCYR_DECRYP_AES/zcu104_joint_aes_MAINN/zcu104_joint_aes_MAINN.gen/sources_1/bd/joint_aes_bd/synth/joint_aes_bd.v:2141]
+WARNING: [Synth 8-7023] instance 'auto_pc' of module 'joint_aes_bd_auto_pc_0' has 56 connections declared, but only 54 given [/home/prasanna/Xilinx_workspa/ENCYR_DECRYP_AES/zcu104_joint_aes_MAINN/zcu104_joint_aes_MAINN.gen/sources_1/bd/joint_aes_bd/synth/joint_aes_bd.v:2141]
+INFO: [Synth 8-6155] done synthesizing module 'm00_couplers_imp_16NZLLA' (0#1) [/home/prasanna/Xilinx_workspa/ENCYR_DECRYP_AES/zcu104_joint_aes_MAINN/zcu104_joint_aes_MAINN.gen/sources_1/bd/joint_aes_bd/synth/joint_aes_bd.v:1790]
+INFO: [Synth 8-6157] synthesizing module 'm01_couplers_imp_13NOERY' [/home/prasanna/Xilinx_workspa/ENCYR_DECRYP_AES/zcu104_joint_aes_MAINN/zcu104_joint_aes_MAINN.gen/sources_1/bd/joint_aes_bd/synth/joint_aes_bd.v:2198]
+INFO: [Synth 8-6157] synthesizing module 'joint_aes_bd_auto_ds_1' [/home/prasanna/Xilinx_workspa/ENCYR_DECRYP_AES/zcu104_joint_aes_MAINN/zcu104_joint_aes_MAINN.runs/synth_1/.Xil/Vivado-33036-prasanna-Aspire-A715-42G/realtime/joint_aes_bd_auto_ds_1_stub.v:6]
+INFO: [Synth 8-6155] done synthesizing module 'joint_aes_bd_auto_ds_1' (0#1) [/home/prasanna/Xilinx_workspa/ENCYR_DECRYP_AES/zcu104_joint_aes_MAINN/zcu104_joint_aes_MAINN.runs/synth_1/.Xil/Vivado-33036-prasanna-Aspire-A715-42G/realtime/joint_aes_bd_auto_ds_1_stub.v:6]
+INFO: [Synth 8-6157] synthesizing module 'joint_aes_bd_auto_pc_1' [/home/prasanna/Xilinx_workspa/ENCYR_DECRYP_AES/zcu104_joint_aes_MAINN/zcu104_joint_aes_MAINN.runs/synth_1/.Xil/Vivado-33036-prasanna-Aspire-A715-42G/realtime/joint_aes_bd_auto_pc_1_stub.v:6]
+INFO: [Synth 8-6155] done synthesizing module 'joint_aes_bd_auto_pc_1' (0#1) [/home/prasanna/Xilinx_workspa/ENCYR_DECRYP_AES/zcu104_joint_aes_MAINN/zcu104_joint_aes_MAINN.runs/synth_1/.Xil/Vivado-33036-prasanna-Aspire-A715-42G/realtime/joint_aes_bd_auto_pc_1_stub.v:6]
+INFO: [Synth 8-6155] done synthesizing module 'm01_couplers_imp_13NOERY' (0#1) [/home/prasanna/Xilinx_workspa/ENCYR_DECRYP_AES/zcu104_joint_aes_MAINN/zcu104_joint_aes_MAINN.gen/sources_1/bd/joint_aes_bd/synth/joint_aes_bd.v:2198]
+INFO: [Synth 8-6157] synthesizing module 'm02_couplers_imp_1EXRONI' [/home/prasanna/Xilinx_workspa/ENCYR_DECRYP_AES/zcu104_joint_aes_MAINN/zcu104_joint_aes_MAINN.gen/sources_1/bd/joint_aes_bd/synth/joint_aes_bd.v:2616]
+INFO: [Synth 8-6157] synthesizing module 'joint_aes_bd_auto_ds_2' [/home/prasanna/Xilinx_workspa/ENCYR_DECRYP_AES/zcu104_joint_aes_MAINN/zcu104_joint_aes_MAINN.runs/synth_1/.Xil/Vivado-33036-prasanna-Aspire-A715-42G/realtime/joint_aes_bd_auto_ds_2_stub.v:6]
+INFO: [Synth 8-6155] done synthesizing module 'joint_aes_bd_auto_ds_2' (0#1) [/home/prasanna/Xilinx_workspa/ENCYR_DECRYP_AES/zcu104_joint_aes_MAINN/zcu104_joint_aes_MAINN.runs/synth_1/.Xil/Vivado-33036-prasanna-Aspire-A715-42G/realtime/joint_aes_bd_auto_ds_2_stub.v:6]
+WARNING: [Synth 8-7071] port 'm_axi_awregion' of module 'joint_aes_bd_auto_ds_2' is unconnected for instance 'auto_ds' [/home/prasanna/Xilinx_workspa/ENCYR_DECRYP_AES/zcu104_joint_aes_MAINN/zcu104_joint_aes_MAINN.gen/sources_1/bd/joint_aes_bd/synth/joint_aes_bd.v:2911]
+WARNING: [Synth 8-7071] port 'm_axi_awqos' of module 'joint_aes_bd_auto_ds_2' is unconnected for instance 'auto_ds' [/home/prasanna/Xilinx_workspa/ENCYR_DECRYP_AES/zcu104_joint_aes_MAINN/zcu104_joint_aes_MAINN.gen/sources_1/bd/joint_aes_bd/synth/joint_aes_bd.v:2911]
+WARNING: [Synth 8-7071] port 'm_axi_arregion' of module 'joint_aes_bd_auto_ds_2' is unconnected for instance 'auto_ds' [/home/prasanna/Xilinx_workspa/ENCYR_DECRYP_AES/zcu104_joint_aes_MAINN/zcu104_joint_aes_MAINN.gen/sources_1/bd/joint_aes_bd/synth/joint_aes_bd.v:2911]
+WARNING: [Synth 8-7071] port 'm_axi_arqos' of module 'joint_aes_bd_auto_ds_2' is unconnected for instance 'auto_ds' [/home/prasanna/Xilinx_workspa/ENCYR_DECRYP_AES/zcu104_joint_aes_MAINN/zcu104_joint_aes_MAINN.gen/sources_1/bd/joint_aes_bd/synth/joint_aes_bd.v:2911]
+WARNING: [Synth 8-7023] instance 'auto_ds' of module 'joint_aes_bd_auto_ds_2' has 76 connections declared, but only 72 given [/home/prasanna/Xilinx_workspa/ENCYR_DECRYP_AES/zcu104_joint_aes_MAINN/zcu104_joint_aes_MAINN.gen/sources_1/bd/joint_aes_bd/synth/joint_aes_bd.v:2911]
+INFO: [Synth 8-6155] done synthesizing module 'm02_couplers_imp_1EXRONI' (0#1) [/home/prasanna/Xilinx_workspa/ENCYR_DECRYP_AES/zcu104_joint_aes_MAINN/zcu104_joint_aes_MAINN.gen/sources_1/bd/joint_aes_bd/synth/joint_aes_bd.v:2616]
+INFO: [Synth 8-6157] synthesizing module 's00_couplers_imp_10SP97H' [/home/prasanna/Xilinx_workspa/ENCYR_DECRYP_AES/zcu104_joint_aes_MAINN/zcu104_joint_aes_MAINN.gen/sources_1/bd/joint_aes_bd/synth/joint_aes_bd.v:2986]
+INFO: [Synth 8-6155] done synthesizing module 's00_couplers_imp_10SP97H' (0#1) [/home/prasanna/Xilinx_workspa/ENCYR_DECRYP_AES/zcu104_joint_aes_MAINN/zcu104_joint_aes_MAINN.gen/sources_1/bd/joint_aes_bd/synth/joint_aes_bd.v:2986]
+INFO: [Synth 8-6157] synthesizing module 's01_couplers_imp_14ZH0YL' [/home/prasanna/Xilinx_workspa/ENCYR_DECRYP_AES/zcu104_joint_aes_MAINN/zcu104_joint_aes_MAINN.gen/sources_1/bd/joint_aes_bd/synth/joint_aes_bd.v:3272]
+INFO: [Synth 8-6155] done synthesizing module 's01_couplers_imp_14ZH0YL' (0#1) [/home/prasanna/Xilinx_workspa/ENCYR_DECRYP_AES/zcu104_joint_aes_MAINN/zcu104_joint_aes_MAINN.gen/sources_1/bd/joint_aes_bd/synth/joint_aes_bd.v:3272]
+INFO: [Synth 8-6157] synthesizing module 'joint_aes_bd_xbar_0' [/home/prasanna/Xilinx_workspa/ENCYR_DECRYP_AES/zcu104_joint_aes_MAINN/zcu104_joint_aes_MAINN.runs/synth_1/.Xil/Vivado-33036-prasanna-Aspire-A715-42G/realtime/joint_aes_bd_xbar_0_stub.v:6]
+INFO: [Synth 8-6155] done synthesizing module 'joint_aes_bd_xbar_0' (0#1) [/home/prasanna/Xilinx_workspa/ENCYR_DECRYP_AES/zcu104_joint_aes_MAINN/zcu104_joint_aes_MAINN.runs/synth_1/.Xil/Vivado-33036-prasanna-Aspire-A715-42G/realtime/joint_aes_bd_xbar_0_stub.v:6]
+WARNING: [Synth 8-7071] port 'm_axi_awuser' of module 'joint_aes_bd_xbar_0' is unconnected for instance 'xbar' [/home/prasanna/Xilinx_workspa/ENCYR_DECRYP_AES/zcu104_joint_aes_MAINN/zcu104_joint_aes_MAINN.gen/sources_1/bd/joint_aes_bd/synth/joint_aes_bd.v:1707]
+WARNING: [Synth 8-7071] port 'm_axi_aruser' of module 'joint_aes_bd_xbar_0' is unconnected for instance 'xbar' [/home/prasanna/Xilinx_workspa/ENCYR_DECRYP_AES/zcu104_joint_aes_MAINN/zcu104_joint_aes_MAINN.gen/sources_1/bd/joint_aes_bd/synth/joint_aes_bd.v:1707]
+WARNING: [Synth 8-7023] instance 'xbar' of module 'joint_aes_bd_xbar_0' has 82 connections declared, but only 80 given [/home/prasanna/Xilinx_workspa/ENCYR_DECRYP_AES/zcu104_joint_aes_MAINN/zcu104_joint_aes_MAINN.gen/sources_1/bd/joint_aes_bd/synth/joint_aes_bd.v:1707]
+INFO: [Synth 8-6155] done synthesizing module 'joint_aes_bd_ps8_0_axi_periph_0' (0#1) [/home/prasanna/Xilinx_workspa/ENCYR_DECRYP_AES/zcu104_joint_aes_MAINN/zcu104_joint_aes_MAINN.gen/sources_1/bd/joint_aes_bd/synth/joint_aes_bd.v:536]
+INFO: [Synth 8-6157] synthesizing module 'joint_aes_bd_rst_ps8_0_100M_0' [/home/prasanna/Xilinx_workspa/ENCYR_DECRYP_AES/zcu104_joint_aes_MAINN/zcu104_joint_aes_MAINN.runs/synth_1/.Xil/Vivado-33036-prasanna-Aspire-A715-42G/realtime/joint_aes_bd_rst_ps8_0_100M_0_stub.v:6]
+INFO: [Synth 8-6155] done synthesizing module 'joint_aes_bd_rst_ps8_0_100M_0' (0#1) [/home/prasanna/Xilinx_workspa/ENCYR_DECRYP_AES/zcu104_joint_aes_MAINN/zcu104_joint_aes_MAINN.runs/synth_1/.Xil/Vivado-33036-prasanna-Aspire-A715-42G/realtime/joint_aes_bd_rst_ps8_0_100M_0_stub.v:6]
+WARNING: [Synth 8-7071] port 'mb_reset' of module 'joint_aes_bd_rst_ps8_0_100M_0' is unconnected for instance 'rst_ps8_0_100M' [/home/prasanna/Xilinx_workspa/ENCYR_DECRYP_AES/zcu104_joint_aes_MAINN/zcu104_joint_aes_MAINN.gen/sources_1/bd/joint_aes_bd/synth/joint_aes_bd.v:443]
+WARNING: [Synth 8-7071] port 'bus_struct_reset' of module 'joint_aes_bd_rst_ps8_0_100M_0' is unconnected for instance 'rst_ps8_0_100M' [/home/prasanna/Xilinx_workspa/ENCYR_DECRYP_AES/zcu104_joint_aes_MAINN/zcu104_joint_aes_MAINN.gen/sources_1/bd/joint_aes_bd/synth/joint_aes_bd.v:443]
+WARNING: [Synth 8-7071] port 'peripheral_reset' of module 'joint_aes_bd_rst_ps8_0_100M_0' is unconnected for instance 'rst_ps8_0_100M' [/home/prasanna/Xilinx_workspa/ENCYR_DECRYP_AES/zcu104_joint_aes_MAINN/zcu104_joint_aes_MAINN.gen/sources_1/bd/joint_aes_bd/synth/joint_aes_bd.v:443]
+WARNING: [Synth 8-7071] port 'interconnect_aresetn' of module 'joint_aes_bd_rst_ps8_0_100M_0' is unconnected for instance 'rst_ps8_0_100M' [/home/prasanna/Xilinx_workspa/ENCYR_DECRYP_AES/zcu104_joint_aes_MAINN/zcu104_joint_aes_MAINN.gen/sources_1/bd/joint_aes_bd/synth/joint_aes_bd.v:443]
+WARNING: [Synth 8-7023] instance 'rst_ps8_0_100M' of module 'joint_aes_bd_rst_ps8_0_100M_0' has 10 connections declared, but only 6 given [/home/prasanna/Xilinx_workspa/ENCYR_DECRYP_AES/zcu104_joint_aes_MAINN/zcu104_joint_aes_MAINN.gen/sources_1/bd/joint_aes_bd/synth/joint_aes_bd.v:443]
+INFO: [Synth 8-6157] synthesizing module 'joint_aes_bd_zynq_ultra_ps_e_0_0' [/home/prasanna/Xilinx_workspa/ENCYR_DECRYP_AES/zcu104_joint_aes_MAINN/zcu104_joint_aes_MAINN.runs/synth_1/.Xil/Vivado-33036-prasanna-Aspire-A715-42G/realtime/joint_aes_bd_zynq_ultra_ps_e_0_0_stub.v:6]
+INFO: [Synth 8-6155] done synthesizing module 'joint_aes_bd_zynq_ultra_ps_e_0_0' (0#1) [/home/prasanna/Xilinx_workspa/ENCYR_DECRYP_AES/zcu104_joint_aes_MAINN/zcu104_joint_aes_MAINN.runs/synth_1/.Xil/Vivado-33036-prasanna-Aspire-A715-42G/realtime/joint_aes_bd_zynq_ultra_ps_e_0_0_stub.v:6]
+INFO: [Synth 8-6155] done synthesizing module 'joint_aes_bd' (0#1) [/home/prasanna/Xilinx_workspa/ENCYR_DECRYP_AES/zcu104_joint_aes_MAINN/zcu104_joint_aes_MAINN.gen/sources_1/bd/joint_aes_bd/synth/joint_aes_bd.v:13]
+INFO: [Synth 8-6155] done synthesizing module 'joint_aes_bd_wrapper' (0#1) [/home/prasanna/Xilinx_workspa/ENCYR_DECRYP_AES/zcu104_joint_aes_MAINN/zcu104_joint_aes_MAINN.gen/sources_1/bd/joint_aes_bd/hdl/joint_aes_bd_wrapper.v:13]
+WARNING: [Synth 8-7129] Port M_ACLK in module s01_couplers_imp_14ZH0YL is either unconnected or has no load
+WARNING: [Synth 8-7129] Port M_ARESETN in module s01_couplers_imp_14ZH0YL is either unconnected or has no load
+WARNING: [Synth 8-7129] Port S_ACLK in module s01_couplers_imp_14ZH0YL is either unconnected or has no load
+WARNING: [Synth 8-7129] Port S_ARESETN in module s01_couplers_imp_14ZH0YL is either unconnected or has no load
+WARNING: [Synth 8-7129] Port M_ACLK in module s00_couplers_imp_10SP97H is either unconnected or has no load
+WARNING: [Synth 8-7129] Port M_ARESETN in module s00_couplers_imp_10SP97H is either unconnected or has no load
+WARNING: [Synth 8-7129] Port S_ACLK in module s00_couplers_imp_10SP97H is either unconnected or has no load
+WARNING: [Synth 8-7129] Port S_ARESETN in module s00_couplers_imp_10SP97H is either unconnected or has no load
+WARNING: [Synth 8-7129] Port M_ACLK in module m02_couplers_imp_1EXRONI is either unconnected or has no load
+WARNING: [Synth 8-7129] Port M_ARESETN in module m02_couplers_imp_1EXRONI is either unconnected or has no load
+WARNING: [Synth 8-7129] Port S_AXI_araddr[39] in module m02_couplers_imp_1EXRONI is either unconnected or has no load
+WARNING: [Synth 8-7129] Port S_AXI_araddr[38] in module m02_couplers_imp_1EXRONI is either unconnected or has no load
+WARNING: [Synth 8-7129] Port S_AXI_araddr[37] in module m02_couplers_imp_1EXRONI is either unconnected or has no load
+WARNING: [Synth 8-7129] Port S_AXI_araddr[36] in module m02_couplers_imp_1EXRONI is either unconnected or has no load
+WARNING: [Synth 8-7129] Port S_AXI_araddr[35] in module m02_couplers_imp_1EXRONI is either unconnected or has no load
+WARNING: [Synth 8-7129] Port S_AXI_araddr[34] in module m02_couplers_imp_1EXRONI is either unconnected or has no load
+WARNING: [Synth 8-7129] Port S_AXI_araddr[33] in module m02_couplers_imp_1EXRONI is either unconnected or has no load
+WARNING: [Synth 8-7129] Port S_AXI_araddr[32] in module m02_couplers_imp_1EXRONI is either unconnected or has no load
+WARNING: [Synth 8-7129] Port S_AXI_araddr[31] in module m02_couplers_imp_1EXRONI is either unconnected or has no load
+WARNING: [Synth 8-7129] Port S_AXI_araddr[30] in module m02_couplers_imp_1EXRONI is either unconnected or has no load
+WARNING: [Synth 8-7129] Port S_AXI_araddr[29] in module m02_couplers_imp_1EXRONI is either unconnected or has no load
+WARNING: [Synth 8-7129] Port S_AXI_araddr[28] in module m02_couplers_imp_1EXRONI is either unconnected or has no load
+WARNING: [Synth 8-7129] Port S_AXI_araddr[27] in module m02_couplers_imp_1EXRONI is either unconnected or has no load
+WARNING: [Synth 8-7129] Port S_AXI_araddr[26] in module m02_couplers_imp_1EXRONI is either unconnected or has no load
+WARNING: [Synth 8-7129] Port S_AXI_araddr[25] in module m02_couplers_imp_1EXRONI is either unconnected or has no load
+WARNING: [Synth 8-7129] Port S_AXI_araddr[24] in module m02_couplers_imp_1EXRONI is either unconnected or has no load
+WARNING: [Synth 8-7129] Port S_AXI_araddr[23] in module m02_couplers_imp_1EXRONI is either unconnected or has no load
+WARNING: [Synth 8-7129] Port S_AXI_araddr[22] in module m02_couplers_imp_1EXRONI is either unconnected or has no load
+WARNING: [Synth 8-7129] Port S_AXI_araddr[21] in module m02_couplers_imp_1EXRONI is either unconnected or has no load
+WARNING: [Synth 8-7129] Port S_AXI_araddr[20] in module m02_couplers_imp_1EXRONI is either unconnected or has no load
+WARNING: [Synth 8-7129] Port S_AXI_araddr[19] in module m02_couplers_imp_1EXRONI is either unconnected or has no load
+WARNING: [Synth 8-7129] Port S_AXI_araddr[18] in module m02_couplers_imp_1EXRONI is either unconnected or has no load
+WARNING: [Synth 8-7129] Port S_AXI_araddr[17] in module m02_couplers_imp_1EXRONI is either unconnected or has no load
+WARNING: [Synth 8-7129] Port S_AXI_araddr[16] in module m02_couplers_imp_1EXRONI is either unconnected or has no load
+WARNING: [Synth 8-7129] Port S_AXI_araddr[15] in module m02_couplers_imp_1EXRONI is either unconnected or has no load
+WARNING: [Synth 8-7129] Port S_AXI_araddr[14] in module m02_couplers_imp_1EXRONI is either unconnected or has no load
+WARNING: [Synth 8-7129] Port S_AXI_araddr[13] in module m02_couplers_imp_1EXRONI is either unconnected or has no load
+WARNING: [Synth 8-7129] Port S_AXI_awaddr[39] in module m02_couplers_imp_1EXRONI is either unconnected or has no load
+WARNING: [Synth 8-7129] Port S_AXI_awaddr[38] in module m02_couplers_imp_1EXRONI is either unconnected or has no load
+WARNING: [Synth 8-7129] Port S_AXI_awaddr[37] in module m02_couplers_imp_1EXRONI is either unconnected or has no load
+WARNING: [Synth 8-7129] Port S_AXI_awaddr[36] in module m02_couplers_imp_1EXRONI is either unconnected or has no load
+WARNING: [Synth 8-7129] Port S_AXI_awaddr[35] in module m02_couplers_imp_1EXRONI is either unconnected or has no load
+WARNING: [Synth 8-7129] Port S_AXI_awaddr[34] in module m02_couplers_imp_1EXRONI is either unconnected or has no load
+WARNING: [Synth 8-7129] Port S_AXI_awaddr[33] in module m02_couplers_imp_1EXRONI is either unconnected or has no load
+WARNING: [Synth 8-7129] Port S_AXI_awaddr[32] in module m02_couplers_imp_1EXRONI is either unconnected or has no load
+WARNING: [Synth 8-7129] Port S_AXI_awaddr[31] in module m02_couplers_imp_1EXRONI is either unconnected or has no load
+WARNING: [Synth 8-7129] Port S_AXI_awaddr[30] in module m02_couplers_imp_1EXRONI is either unconnected or has no load
+WARNING: [Synth 8-7129] Port S_AXI_awaddr[29] in module m02_couplers_imp_1EXRONI is either unconnected or has no load
+WARNING: [Synth 8-7129] Port S_AXI_awaddr[28] in module m02_couplers_imp_1EXRONI is either unconnected or has no load
+WARNING: [Synth 8-7129] Port S_AXI_awaddr[27] in module m02_couplers_imp_1EXRONI is either unconnected or has no load
+WARNING: [Synth 8-7129] Port S_AXI_awaddr[26] in module m02_couplers_imp_1EXRONI is either unconnected or has no load
+WARNING: [Synth 8-7129] Port S_AXI_awaddr[25] in module m02_couplers_imp_1EXRONI is either unconnected or has no load
+WARNING: [Synth 8-7129] Port S_AXI_awaddr[24] in module m02_couplers_imp_1EXRONI is either unconnected or has no load
+WARNING: [Synth 8-7129] Port S_AXI_awaddr[23] in module m02_couplers_imp_1EXRONI is either unconnected or has no load
+WARNING: [Synth 8-7129] Port S_AXI_awaddr[22] in module m02_couplers_imp_1EXRONI is either unconnected or has no load
+WARNING: [Synth 8-7129] Port S_AXI_awaddr[21] in module m02_couplers_imp_1EXRONI is either unconnected or has no load
+WARNING: [Synth 8-7129] Port S_AXI_awaddr[20] in module m02_couplers_imp_1EXRONI is either unconnected or has no load
+WARNING: [Synth 8-7129] Port S_AXI_awaddr[19] in module m02_couplers_imp_1EXRONI is either unconnected or has no load
+WARNING: [Synth 8-7129] Port S_AXI_awaddr[18] in module m02_couplers_imp_1EXRONI is either unconnected or has no load
+WARNING: [Synth 8-7129] Port S_AXI_awaddr[17] in module m02_couplers_imp_1EXRONI is either unconnected or has no load
+WARNING: [Synth 8-7129] Port S_AXI_awaddr[16] in module m02_couplers_imp_1EXRONI is either unconnected or has no load
+WARNING: [Synth 8-7129] Port S_AXI_awaddr[15] in module m02_couplers_imp_1EXRONI is either unconnected or has no load
+WARNING: [Synth 8-7129] Port S_AXI_awaddr[14] in module m02_couplers_imp_1EXRONI is either unconnected or has no load
+WARNING: [Synth 8-7129] Port S_AXI_awaddr[13] in module m02_couplers_imp_1EXRONI is either unconnected or has no load
+WARNING: [Synth 8-7129] Port M_ACLK in module m01_couplers_imp_13NOERY is either unconnected or has no load
+WARNING: [Synth 8-7129] Port M_ARESETN in module m01_couplers_imp_13NOERY is either unconnected or has no load
+WARNING: [Synth 8-7129] Port M_ACLK in module m00_couplers_imp_16NZLLA is either unconnected or has no load
+WARNING: [Synth 8-7129] Port M_ARESETN in module m00_couplers_imp_16NZLLA is either unconnected or has no load
+WARNING: [Synth 8-7129] Port M00_ACLK in module joint_aes_bd_ps8_0_axi_periph_0 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port M00_ARESETN in module joint_aes_bd_ps8_0_axi_periph_0 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port M01_ACLK in module joint_aes_bd_ps8_0_axi_periph_0 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port M01_ARESETN in module joint_aes_bd_ps8_0_axi_periph_0 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port M02_ACLK in module joint_aes_bd_ps8_0_axi_periph_0 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port M02_ARESETN in module joint_aes_bd_ps8_0_axi_periph_0 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port S00_ACLK in module joint_aes_bd_ps8_0_axi_periph_0 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port S00_ARESETN in module joint_aes_bd_ps8_0_axi_periph_0 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port S01_ACLK in module joint_aes_bd_ps8_0_axi_periph_0 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port S01_ARESETN in module joint_aes_bd_ps8_0_axi_periph_0 is either unconnected or has no load
+---------------------------------------------------------------------------------
+Finished RTL Elaboration : Time (s): cpu = 00:00:05 ; elapsed = 00:00:05 . Memory (MB): peak = 2781.289 ; gain = 375.629 ; free physical = 120 ; free virtual = 4168
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Handling Custom Attributes
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Handling Custom Attributes : Time (s): cpu = 00:00:05 ; elapsed = 00:00:05 . Memory (MB): peak = 2784.258 ; gain = 378.598 ; free physical = 133 ; free virtual = 4180
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished RTL Optimization Phase 1 : Time (s): cpu = 00:00:05 ; elapsed = 00:00:05 . Memory (MB): peak = 2784.258 ; gain = 378.598 ; free physical = 133 ; free virtual = 4180
+---------------------------------------------------------------------------------
+Netlist sorting complete. Time (s): cpu = 00:00:00.03 ; elapsed = 00:00:00.03 . Memory (MB): peak = 2792.258 ; gain = 0.000 ; free physical = 132 ; free virtual = 4180
+INFO: [Project 1-570] Preparing netlist for logic optimization
+
+Processing XDC Constraints
+Initializing timing engine
+Parsing XDC File [/home/prasanna/Xilinx_workspa/ENCYR_DECRYP_AES/zcu104_joint_aes_MAINN/zcu104_joint_aes_MAINN.gen/sources_1/bd/joint_aes_bd/ip/joint_aes_bd_zynq_ultra_ps_e_0_0/joint_aes_bd_zynq_ultra_ps_e_0_0/joint_aes_bd_zynq_ultra_ps_e_0_0_in_context.xdc] for cell 'joint_aes_bd_i/zynq_ultra_ps_e_0'
+create_clock: Time (s): cpu = 00:00:07 ; elapsed = 00:00:07 . Memory (MB): peak = 2859.258 ; gain = 0.000 ; free physical = 148 ; free virtual = 4190
+Finished Parsing XDC File [/home/prasanna/Xilinx_workspa/ENCYR_DECRYP_AES/zcu104_joint_aes_MAINN/zcu104_joint_aes_MAINN.gen/sources_1/bd/joint_aes_bd/ip/joint_aes_bd_zynq_ultra_ps_e_0_0/joint_aes_bd_zynq_ultra_ps_e_0_0/joint_aes_bd_zynq_ultra_ps_e_0_0_in_context.xdc] for cell 'joint_aes_bd_i/zynq_ultra_ps_e_0'
+Parsing XDC File [/home/prasanna/Xilinx_workspa/ENCYR_DECRYP_AES/zcu104_joint_aes_MAINN/zcu104_joint_aes_MAINN.gen/sources_1/bd/joint_aes_bd/ip/joint_aes_bd_aes_axi_lite_0_0/joint_aes_bd_aes_axi_lite_0_0/joint_aes_bd_aes_axi_lite_0_0_in_context.xdc] for cell 'joint_aes_bd_i/aes_axi_lite_0'
+Finished Parsing XDC File [/home/prasanna/Xilinx_workspa/ENCYR_DECRYP_AES/zcu104_joint_aes_MAINN/zcu104_joint_aes_MAINN.gen/sources_1/bd/joint_aes_bd/ip/joint_aes_bd_aes_axi_lite_0_0/joint_aes_bd_aes_axi_lite_0_0/joint_aes_bd_aes_axi_lite_0_0_in_context.xdc] for cell 'joint_aes_bd_i/aes_axi_lite_0'
+Parsing XDC File [/home/prasanna/Xilinx_workspa/ENCYR_DECRYP_AES/zcu104_joint_aes_MAINN/zcu104_joint_aes_MAINN.gen/sources_1/bd/joint_aes_bd/ip/joint_aes_bd_aes_decrypt_axi_0_0/joint_aes_bd_aes_decrypt_axi_0_0/joint_aes_bd_aes_decrypt_axi_0_0_in_context.xdc] for cell 'joint_aes_bd_i/aes_decrypt_axi_0'
+Finished Parsing XDC File [/home/prasanna/Xilinx_workspa/ENCYR_DECRYP_AES/zcu104_joint_aes_MAINN/zcu104_joint_aes_MAINN.gen/sources_1/bd/joint_aes_bd/ip/joint_aes_bd_aes_decrypt_axi_0_0/joint_aes_bd_aes_decrypt_axi_0_0/joint_aes_bd_aes_decrypt_axi_0_0_in_context.xdc] for cell 'joint_aes_bd_i/aes_decrypt_axi_0'
+Parsing XDC File [/home/prasanna/Xilinx_workspa/ENCYR_DECRYP_AES/zcu104_joint_aes_MAINN/zcu104_joint_aes_MAINN.gen/sources_1/bd/joint_aes_bd/ip/joint_aes_bd_axi_bram_ctrl_0_0/joint_aes_bd_axi_bram_ctrl_0_0/joint_aes_bd_axi_bram_ctrl_0_0_in_context.xdc] for cell 'joint_aes_bd_i/axi_bram_ctrl_0'
+Finished Parsing XDC File [/home/prasanna/Xilinx_workspa/ENCYR_DECRYP_AES/zcu104_joint_aes_MAINN/zcu104_joint_aes_MAINN.gen/sources_1/bd/joint_aes_bd/ip/joint_aes_bd_axi_bram_ctrl_0_0/joint_aes_bd_axi_bram_ctrl_0_0/joint_aes_bd_axi_bram_ctrl_0_0_in_context.xdc] for cell 'joint_aes_bd_i/axi_bram_ctrl_0'
+Parsing XDC File [/home/prasanna/Xilinx_workspa/ENCYR_DECRYP_AES/zcu104_joint_aes_MAINN/zcu104_joint_aes_MAINN.gen/sources_1/bd/joint_aes_bd/ip/joint_aes_bd_xbar_0/joint_aes_bd_xbar_0/joint_aes_bd_xbar_0_in_context.xdc] for cell 'joint_aes_bd_i/ps8_0_axi_periph/xbar'
+Finished Parsing XDC File [/home/prasanna/Xilinx_workspa/ENCYR_DECRYP_AES/zcu104_joint_aes_MAINN/zcu104_joint_aes_MAINN.gen/sources_1/bd/joint_aes_bd/ip/joint_aes_bd_xbar_0/joint_aes_bd_xbar_0/joint_aes_bd_xbar_0_in_context.xdc] for cell 'joint_aes_bd_i/ps8_0_axi_periph/xbar'
+Parsing XDC File [/home/prasanna/Xilinx_workspa/ENCYR_DECRYP_AES/zcu104_joint_aes_MAINN/zcu104_joint_aes_MAINN.gen/sources_1/bd/joint_aes_bd/ip/joint_aes_bd_auto_ds_0/joint_aes_bd_auto_ds_0/joint_aes_bd_auto_ds_0_in_context.xdc] for cell 'joint_aes_bd_i/ps8_0_axi_periph/m00_couplers/auto_ds'
+Finished Parsing XDC File [/home/prasanna/Xilinx_workspa/ENCYR_DECRYP_AES/zcu104_joint_aes_MAINN/zcu104_joint_aes_MAINN.gen/sources_1/bd/joint_aes_bd/ip/joint_aes_bd_auto_ds_0/joint_aes_bd_auto_ds_0/joint_aes_bd_auto_ds_0_in_context.xdc] for cell 'joint_aes_bd_i/ps8_0_axi_periph/m00_couplers/auto_ds'
+Parsing XDC File [/home/prasanna/Xilinx_workspa/ENCYR_DECRYP_AES/zcu104_joint_aes_MAINN/zcu104_joint_aes_MAINN.gen/sources_1/bd/joint_aes_bd/ip/joint_aes_bd_auto_pc_0/joint_aes_bd_auto_pc_0/joint_aes_bd_auto_pc_0_in_context.xdc] for cell 'joint_aes_bd_i/ps8_0_axi_periph/m00_couplers/auto_pc'
+Finished Parsing XDC File [/home/prasanna/Xilinx_workspa/ENCYR_DECRYP_AES/zcu104_joint_aes_MAINN/zcu104_joint_aes_MAINN.gen/sources_1/bd/joint_aes_bd/ip/joint_aes_bd_auto_pc_0/joint_aes_bd_auto_pc_0/joint_aes_bd_auto_pc_0_in_context.xdc] for cell 'joint_aes_bd_i/ps8_0_axi_periph/m00_couplers/auto_pc'
+Parsing XDC File [/home/prasanna/Xilinx_workspa/ENCYR_DECRYP_AES/zcu104_joint_aes_MAINN/zcu104_joint_aes_MAINN.gen/sources_1/bd/joint_aes_bd/ip/joint_aes_bd_auto_ds_1/joint_aes_bd_auto_ds_1/joint_aes_bd_auto_ds_0_in_context.xdc] for cell 'joint_aes_bd_i/ps8_0_axi_periph/m01_couplers/auto_ds'
+Finished Parsing XDC File [/home/prasanna/Xilinx_workspa/ENCYR_DECRYP_AES/zcu104_joint_aes_MAINN/zcu104_joint_aes_MAINN.gen/sources_1/bd/joint_aes_bd/ip/joint_aes_bd_auto_ds_1/joint_aes_bd_auto_ds_1/joint_aes_bd_auto_ds_0_in_context.xdc] for cell 'joint_aes_bd_i/ps8_0_axi_periph/m01_couplers/auto_ds'
+Parsing XDC File [/home/prasanna/Xilinx_workspa/ENCYR_DECRYP_AES/zcu104_joint_aes_MAINN/zcu104_joint_aes_MAINN.gen/sources_1/bd/joint_aes_bd/ip/joint_aes_bd_auto_pc_1/joint_aes_bd_auto_pc_1/joint_aes_bd_auto_pc_0_in_context.xdc] for cell 'joint_aes_bd_i/ps8_0_axi_periph/m01_couplers/auto_pc'
+Finished Parsing XDC File [/home/prasanna/Xilinx_workspa/ENCYR_DECRYP_AES/zcu104_joint_aes_MAINN/zcu104_joint_aes_MAINN.gen/sources_1/bd/joint_aes_bd/ip/joint_aes_bd_auto_pc_1/joint_aes_bd_auto_pc_1/joint_aes_bd_auto_pc_0_in_context.xdc] for cell 'joint_aes_bd_i/ps8_0_axi_periph/m01_couplers/auto_pc'
+Parsing XDC File [/home/prasanna/Xilinx_workspa/ENCYR_DECRYP_AES/zcu104_joint_aes_MAINN/zcu104_joint_aes_MAINN.gen/sources_1/bd/joint_aes_bd/ip/joint_aes_bd_auto_ds_2/joint_aes_bd_auto_ds_2/joint_aes_bd_auto_ds_2_in_context.xdc] for cell 'joint_aes_bd_i/ps8_0_axi_periph/m02_couplers/auto_ds'
+Finished Parsing XDC File [/home/prasanna/Xilinx_workspa/ENCYR_DECRYP_AES/zcu104_joint_aes_MAINN/zcu104_joint_aes_MAINN.gen/sources_1/bd/joint_aes_bd/ip/joint_aes_bd_auto_ds_2/joint_aes_bd_auto_ds_2/joint_aes_bd_auto_ds_2_in_context.xdc] for cell 'joint_aes_bd_i/ps8_0_axi_periph/m02_couplers/auto_ds'
+Parsing XDC File [/home/prasanna/Xilinx_workspa/ENCYR_DECRYP_AES/zcu104_joint_aes_MAINN/zcu104_joint_aes_MAINN.gen/sources_1/bd/joint_aes_bd/ip/joint_aes_bd_rst_ps8_0_100M_0/joint_aes_bd_rst_ps8_0_100M_0/joint_aes_bd_rst_ps8_0_100M_0_in_context.xdc] for cell 'joint_aes_bd_i/rst_ps8_0_100M'
+Finished Parsing XDC File [/home/prasanna/Xilinx_workspa/ENCYR_DECRYP_AES/zcu104_joint_aes_MAINN/zcu104_joint_aes_MAINN.gen/sources_1/bd/joint_aes_bd/ip/joint_aes_bd_rst_ps8_0_100M_0/joint_aes_bd_rst_ps8_0_100M_0/joint_aes_bd_rst_ps8_0_100M_0_in_context.xdc] for cell 'joint_aes_bd_i/rst_ps8_0_100M'
+Parsing XDC File [/home/prasanna/Xilinx_workspa/ENCYR_DECRYP_AES/zcu104_joint_aes_MAINN/zcu104_joint_aes_MAINN.gen/sources_1/bd/joint_aes_bd/ip/joint_aes_bd_axi_bram_ctrl_0_bram_0/joint_aes_bd_axi_bram_ctrl_0_bram_0/joint_aes_bd_axi_bram_ctrl_0_bram_0_in_context.xdc] for cell 'joint_aes_bd_i/axi_bram_ctrl_0_bram'
+Finished Parsing XDC File [/home/prasanna/Xilinx_workspa/ENCYR_DECRYP_AES/zcu104_joint_aes_MAINN/zcu104_joint_aes_MAINN.gen/sources_1/bd/joint_aes_bd/ip/joint_aes_bd_axi_bram_ctrl_0_bram_0/joint_aes_bd_axi_bram_ctrl_0_bram_0/joint_aes_bd_axi_bram_ctrl_0_bram_0_in_context.xdc] for cell 'joint_aes_bd_i/axi_bram_ctrl_0_bram'
+Parsing XDC File [/home/prasanna/Xilinx_workspa/ENCYR_DECRYP_AES/zcu104_joint_aes_MAINN/zcu104_joint_aes_MAINN.srcs/constrs_1/new/ila_debug.xdc]
+Finished Parsing XDC File [/home/prasanna/Xilinx_workspa/ENCYR_DECRYP_AES/zcu104_joint_aes_MAINN/zcu104_joint_aes_MAINN.srcs/constrs_1/new/ila_debug.xdc]
+INFO: [Project 1-236] Implementation specific constraints were found while reading constraint file [/home/prasanna/Xilinx_workspa/ENCYR_DECRYP_AES/zcu104_joint_aes_MAINN/zcu104_joint_aes_MAINN.srcs/constrs_1/new/ila_debug.xdc]. These constraints will be ignored for synthesis but will be used in implementation. Impacted constraints are listed in the file [.Xil/joint_aes_bd_wrapper_propImpl.xdc].
+Resolution: To avoid this warning, move constraints listed in [.Xil/joint_aes_bd_wrapper_propImpl.xdc] to another XDC file and exclude this new file from synthesis with the used_in_synthesis property (File Properties dialog in GUI) and re-run elaboration/synthesis.
+Parsing XDC File [/home/prasanna/Xilinx_workspa/ENCYR_DECRYP_AES/zcu104_joint_aes_MAINN/zcu104_joint_aes_MAINN.runs/synth_1/dont_touch.xdc]
+Finished Parsing XDC File [/home/prasanna/Xilinx_workspa/ENCYR_DECRYP_AES/zcu104_joint_aes_MAINN/zcu104_joint_aes_MAINN.runs/synth_1/dont_touch.xdc]
+Completed Processing XDC Constraints
+
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 2859.258 ; gain = 0.000 ; free physical = 147 ; free virtual = 4189
+INFO: [Project 1-111] Unisim Transformation Summary:
+No Unisim elements were transformed.
+
+Constraint Validation Runtime : Time (s): cpu = 00:00:00.01 ; elapsed = 00:00:00.01 . Memory (MB): peak = 2859.293 ; gain = 0.000 ; free physical = 147 ; free virtual = 4189
+WARNING: [Timing 38-316] Clock period '20.000' specified during out-of-context synthesis of instance 'joint_aes_bd_i/axi_bram_ctrl_0_bram' at clock pin 'clka' is different from the actual clock period '10.000', this can lead to different synthesis results.
+INFO: [Designutils 20-5440] No compile time benefit to using incremental synthesis; A full resynthesis will be run
+INFO: [Designutils 20-4379] Flow is switching to default flow due to incremental criteria not met. If you would like to alter this behaviour and have the flow terminate instead, please set the following parameter config_implementation {autoIncr.Synth.RejectBehavior Terminate}
+---------------------------------------------------------------------------------
+Finished Constraint Validation : Time (s): cpu = 00:00:17 ; elapsed = 00:00:18 . Memory (MB): peak = 2859.293 ; gain = 453.633 ; free physical = 149 ; free virtual = 4192
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Loading Part and Timing Information
+---------------------------------------------------------------------------------
+Loading part: xczu7ev-ffvc1156-2-e
+INFO: [Synth 8-6742] Reading net delay rules and data
+---------------------------------------------------------------------------------
+Finished Loading Part and Timing Information : Time (s): cpu = 00:00:17 ; elapsed = 00:00:18 . Memory (MB): peak = 2859.293 ; gain = 453.633 ; free physical = 149 ; free virtual = 4192
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Applying 'set_property' XDC Constraints
+---------------------------------------------------------------------------------
+Applied set_property KEEP_HIERARCHY = SOFT for joint_aes_bd_i. (constraint file  auto generated constraint).
+Applied set_property KEEP_HIERARCHY = SOFT for joint_aes_bd_i/zynq_ultra_ps_e_0. (constraint file  auto generated constraint).
+Applied set_property KEEP_HIERARCHY = SOFT for joint_aes_bd_i/aes_axi_lite_0. (constraint file  auto generated constraint).
+Applied set_property KEEP_HIERARCHY = SOFT for joint_aes_bd_i/aes_decrypt_axi_0. (constraint file  auto generated constraint).
+Applied set_property KEEP_HIERARCHY = SOFT for joint_aes_bd_i/axi_bram_ctrl_0. (constraint file  auto generated constraint).
+Applied set_property KEEP_HIERARCHY = SOFT for joint_aes_bd_i/ps8_0_axi_periph/xbar. (constraint file  auto generated constraint).
+Applied set_property KEEP_HIERARCHY = SOFT for joint_aes_bd_i/ps8_0_axi_periph/m00_couplers/auto_ds. (constraint file  auto generated constraint).
+Applied set_property KEEP_HIERARCHY = SOFT for joint_aes_bd_i/ps8_0_axi_periph/m00_couplers/auto_pc. (constraint file  auto generated constraint).
+Applied set_property KEEP_HIERARCHY = SOFT for joint_aes_bd_i/ps8_0_axi_periph/m01_couplers/auto_ds. (constraint file  auto generated constraint).
+Applied set_property KEEP_HIERARCHY = SOFT for joint_aes_bd_i/ps8_0_axi_periph/m01_couplers/auto_pc. (constraint file  auto generated constraint).
+Applied set_property KEEP_HIERARCHY = SOFT for joint_aes_bd_i/ps8_0_axi_periph/m02_couplers/auto_ds. (constraint file  auto generated constraint).
+Applied set_property KEEP_HIERARCHY = SOFT for joint_aes_bd_i/ps8_0_axi_periph. (constraint file  auto generated constraint).
+Applied set_property KEEP_HIERARCHY = SOFT for joint_aes_bd_i/rst_ps8_0_100M. (constraint file  auto generated constraint).
+Applied set_property KEEP_HIERARCHY = SOFT for joint_aes_bd_i/axi_bram_ctrl_0_bram. (constraint file  auto generated constraint).
+---------------------------------------------------------------------------------
+Finished applying 'set_property' XDC Constraints : Time (s): cpu = 00:00:18 ; elapsed = 00:00:18 . Memory (MB): peak = 2859.293 ; gain = 453.633 ; free physical = 149 ; free virtual = 4192
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished RTL Optimization Phase 2 : Time (s): cpu = 00:00:18 ; elapsed = 00:00:18 . Memory (MB): peak = 2859.293 ; gain = 453.633 ; free physical = 145 ; free virtual = 4189
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start RTL Component Statistics 
+---------------------------------------------------------------------------------
+Detailed RTL Component Info : 
+---------------------------------------------------------------------------------
+Finished RTL Component Statistics 
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Part Resource Summary
+---------------------------------------------------------------------------------
+Part Resources:
+DSPs: 1728 (col length:144)
+BRAMs: 624 (col length: RAMB18 144 RAMB36 72)
+---------------------------------------------------------------------------------
+Finished Part Resource Summary
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Cross Boundary and Area Optimization
+---------------------------------------------------------------------------------
+WARNING: [Synth 8-7080] Parallel synthesis criteria is not met
+WARNING: [Synth 8-7129] Port M00_ACLK in module joint_aes_bd_ps8_0_axi_periph_0 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port M00_ARESETN in module joint_aes_bd_ps8_0_axi_periph_0 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port M01_ACLK in module joint_aes_bd_ps8_0_axi_periph_0 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port M01_ARESETN in module joint_aes_bd_ps8_0_axi_periph_0 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port M02_ACLK in module joint_aes_bd_ps8_0_axi_periph_0 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port M02_ARESETN in module joint_aes_bd_ps8_0_axi_periph_0 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port S00_ACLK in module joint_aes_bd_ps8_0_axi_periph_0 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port S00_ARESETN in module joint_aes_bd_ps8_0_axi_periph_0 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port S01_ACLK in module joint_aes_bd_ps8_0_axi_periph_0 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port S01_ARESETN in module joint_aes_bd_ps8_0_axi_periph_0 is either unconnected or has no load
+---------------------------------------------------------------------------------
+Finished Cross Boundary and Area Optimization : Time (s): cpu = 00:00:19 ; elapsed = 00:00:19 . Memory (MB): peak = 2859.293 ; gain = 453.633 ; free physical = 144 ; free virtual = 4193
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Applying XDC Timing Constraints
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Applying XDC Timing Constraints : Time (s): cpu = 00:00:26 ; elapsed = 00:00:27 . Memory (MB): peak = 3346.688 ; gain = 941.027 ; free physical = 151 ; free virtual = 3776
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Timing Optimization
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Timing Optimization : Time (s): cpu = 00:00:26 ; elapsed = 00:00:27 . Memory (MB): peak = 3346.688 ; gain = 941.027 ; free physical = 151 ; free virtual = 3776
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Technology Mapping
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Technology Mapping : Time (s): cpu = 00:00:26 ; elapsed = 00:00:27 . Memory (MB): peak = 3358.703 ; gain = 953.043 ; free physical = 139 ; free virtual = 3764
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start IO Insertion
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Flattening Before IO Insertion
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Flattening Before IO Insertion
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Final Netlist Cleanup
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Final Netlist Cleanup
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished IO Insertion : Time (s): cpu = 00:00:30 ; elapsed = 00:00:31 . Memory (MB): peak = 3372.578 ; gain = 966.918 ; free physical = 136 ; free virtual = 3761
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Renaming Generated Instances
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Renaming Generated Instances : Time (s): cpu = 00:00:30 ; elapsed = 00:00:31 . Memory (MB): peak = 3372.578 ; gain = 966.918 ; free physical = 136 ; free virtual = 3761
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Rebuilding User Hierarchy
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Rebuilding User Hierarchy : Time (s): cpu = 00:00:30 ; elapsed = 00:00:31 . Memory (MB): peak = 3372.578 ; gain = 966.918 ; free physical = 136 ; free virtual = 3761
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Renaming Generated Ports
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Renaming Generated Ports : Time (s): cpu = 00:00:30 ; elapsed = 00:00:31 . Memory (MB): peak = 3372.578 ; gain = 966.918 ; free physical = 136 ; free virtual = 3761
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Handling Custom Attributes
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Handling Custom Attributes : Time (s): cpu = 00:00:30 ; elapsed = 00:00:31 . Memory (MB): peak = 3372.578 ; gain = 966.918 ; free physical = 136 ; free virtual = 3761
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Renaming Generated Nets
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Renaming Generated Nets : Time (s): cpu = 00:00:30 ; elapsed = 00:00:31 . Memory (MB): peak = 3372.578 ; gain = 966.918 ; free physical = 135 ; free virtual = 3761
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Writing Synthesis Report
+---------------------------------------------------------------------------------
+
+Report BlackBoxes: 
++------+------------------------------------+----------+
+|      |BlackBox name                       |Instances |
++------+------------------------------------+----------+
+|1     |joint_aes_bd_xbar_0                 |         1|
+|2     |joint_aes_bd_auto_ds_0              |         1|
+|3     |joint_aes_bd_auto_pc_0              |         1|
+|4     |joint_aes_bd_auto_ds_1              |         1|
+|5     |joint_aes_bd_auto_pc_1              |         1|
+|6     |joint_aes_bd_auto_ds_2              |         1|
+|7     |joint_aes_bd_aes_axi_lite_0_0       |         1|
+|8     |joint_aes_bd_aes_decrypt_axi_0_0    |         1|
+|9     |joint_aes_bd_axi_bram_ctrl_0_0      |         1|
+|10    |joint_aes_bd_axi_bram_ctrl_0_bram_0 |         1|
+|11    |joint_aes_bd_rst_ps8_0_100M_0       |         1|
+|12    |joint_aes_bd_zynq_ultra_ps_e_0_0    |         1|
++------+------------------------------------+----------+
+
+Report Cell Usage: 
++------+----------------------------------+------+
+|      |Cell                              |Count |
++------+----------------------------------+------+
+|1     |joint_aes_bd_aes_axi_lite_0       |     1|
+|2     |joint_aes_bd_aes_decrypt_axi_0    |     1|
+|3     |joint_aes_bd_auto_ds              |     3|
+|6     |joint_aes_bd_auto_pc              |     2|
+|8     |joint_aes_bd_axi_bram_ctrl_0      |     1|
+|9     |joint_aes_bd_axi_bram_ctrl_0_bram |     1|
+|10    |joint_aes_bd_rst_ps8_0_100M       |     1|
+|11    |joint_aes_bd_xbar                 |     1|
+|12    |joint_aes_bd_zynq_ultra_ps_e_0    |     1|
++------+----------------------------------+------+
+---------------------------------------------------------------------------------
+Finished Writing Synthesis Report : Time (s): cpu = 00:00:30 ; elapsed = 00:00:31 . Memory (MB): peak = 3372.578 ; gain = 966.918 ; free physical = 135 ; free virtual = 3761
+---------------------------------------------------------------------------------
+Synthesis finished with 0 errors, 0 critical warnings and 11 warnings.
+Synthesis Optimization Runtime : Time (s): cpu = 00:00:22 ; elapsed = 00:00:22 . Memory (MB): peak = 3372.578 ; gain = 891.883 ; free physical = 135 ; free virtual = 3761
+Synthesis Optimization Complete : Time (s): cpu = 00:00:30 ; elapsed = 00:00:31 . Memory (MB): peak = 3372.586 ; gain = 966.918 ; free physical = 135 ; free virtual = 3761
+INFO: [Project 1-571] Translating synthesized netlist
+Netlist sorting complete. Time (s): cpu = 00:00:00.02 ; elapsed = 00:00:00.02 . Memory (MB): peak = 3372.586 ; gain = 0.000 ; free physical = 415 ; free virtual = 4040
+INFO: [Project 1-570] Preparing netlist for logic optimization
+INFO: [Opt 31-138] Pushed 0 inverter(s) to 0 load pin(s).
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 3415.203 ; gain = 0.000 ; free physical = 377 ; free virtual = 4003
+INFO: [Project 1-111] Unisim Transformation Summary:
+No Unisim elements were transformed.
+
+Synth Design complete | Checksum: 604dda32
+INFO: [Common 17-83] Releasing license: Synthesis
+63 Infos, 113 Warnings, 0 Critical Warnings and 0 Errors encountered.
+synth_design completed successfully
+synth_design: Time (s): cpu = 00:00:38 ; elapsed = 00:00:37 . Memory (MB): peak = 3429.176 ; gain = 2091.461 ; free physical = 359 ; free virtual = 3985
+INFO: [Common 17-2834] synth_design peak Physical Memory [PSS] (MB): overall = 2695.777; main = 2695.777; forked = 397.838
+INFO: [Common 17-2834] synth_design peak Virtual Memory [VSS] (MB): overall = 3882.555; main = 3429.145; forked = 1023.293
+INFO: [Common 17-1381] The checkpoint '/home/prasanna/Xilinx_workspa/ENCYR_DECRYP_AES/zcu104_joint_aes_MAINN/zcu104_joint_aes_MAINN.runs/synth_1/joint_aes_bd_wrapper.dcp' has been generated.
+INFO: [runtcl-4] Executing : report_utilization -file joint_aes_bd_wrapper_utilization_synth.rpt -pb joint_aes_bd_wrapper_utilization_synth.pb
+INFO: [Common 17-206] Exiting Vivado at Tue Dec 15 12:02:04 2026...

@@ -1,0 +1,26 @@
+# compile verilog/system verilog design source files
+verilog xil_defaultlib  --include "../../../../zcu104_joint_aes_MAINN.gen/sources_1/bd/joint_aes_bd/ipshared/ec67/hdl" --include "../../../../zcu104_joint_aes_MAINN.gen/sources_1/bd/joint_aes_bd/ipshared/2fcd/hdl" --include "/home/prasanna/Xilinx_Vivado/Vivado/2023.2/data/xilinx_vip/include" \
+"../../../../ENcryp_Tb_RTL/aes128_encrypt.v" \
+"../../../../ENcryp_Tb_RTL/aes_add_round_keys.v" \
+"../../../../ENcryp_Tb_RTL/aes_axi_lite.v" \
+"../../../../Decryp_Tb_RTL/aes_decrypt_axi.v" \
+"../../../../Decryp_Tb_RTL/aes_decrypt_axi_S00_AXI.v" \
+"../../../../ENcryp_Tb_RTL/aes_final_round.v" \
+"../../../../Decryp_Tb_RTL/aes_inv_cipher.v" \
+"../../../../ENcryp_Tb_RTL/aes_key_expand.v" \
+"../../../../ENcryp_Tb_RTL/aes_mix_columns.v" \
+"../../../../ENcryp_Tb_RTL/aes_round.v" \
+"../../../../ENcryp_Tb_RTL/aes_sbox.v" \
+"../../../../ENcryp_Tb_RTL/aes_shift_rows.v" \
+"../../../../ENcryp_Tb_RTL/aes_sub_bytes.v" \
+"../../../../Decryp_Tb_RTL/inv_mix_columns.v" \
+"../../../../Decryp_Tb_RTL/inv_shift_rows.v" \
+"../../../../Decryp_Tb_RTL/inv_sub_bytes.v" \
+"../../../../Decryp_Tb_RTL/key_expansion.v" \
+"../../../../tb_ip/tb_aes_joint.v" \
+
+# compile glbl module
+verilog xil_defaultlib "glbl.v"
+
+# Do not sort compile order
+nosort

@@ -1,0 +1,152 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<wave_config>
+   <wave_state>
+   </wave_state>
+   <db_ref_list>
+      <db_ref path="tb_aes_joint_behav.wdb" id="1">
+         <top_modules>
+            <top_module name="glbl" />
+            <top_module name="tb_aes_joint" />
+         </top_modules>
+      </db_ref>
+   </db_ref_list>
+   <zoom_setting>
+      <ZoomStartTime time="2,301,960 ps"></ZoomStartTime>
+      <ZoomEndTime time="2,321,561 ps"></ZoomEndTime>
+      <Cursor1Time time="2,305,000 ps"></Cursor1Time>
+   </zoom_setting>
+   <column_width_setting>
+      <NameColumnWidth column_width="189"></NameColumnWidth>
+      <ValueColumnWidth column_width="88"></ValueColumnWidth>
+   </column_width_setting>
+   <WVObjectSize size="2" />
+   <wave_markers>
+      <marker label="" time="2396000" />
+      <marker label="" time="2305000" />
+   </wave_markers>
+   <wvobject type="group" fp_name="group47">
+      <obj_property name="label">Encrypt</obj_property>
+      <obj_property name="DisplayName">label</obj_property>
+      <wvobject type="logic" fp_name="/tb_aes_joint/u_enc/aes_core/start">
+         <obj_property name="ElementShortName">start</obj_property>
+         <obj_property name="ObjectShortName">start</obj_property>
+      </wvobject>
+      <wvobject type="logic" fp_name="/tb_aes_joint/u_enc/aes_core/busy">
+         <obj_property name="ElementShortName">busy</obj_property>
+         <obj_property name="ObjectShortName">busy</obj_property>
+      </wvobject>
+      <wvobject type="logic" fp_name="/tb_aes_joint/u_enc/aes_core/done">
+         <obj_property name="ElementShortName">done</obj_property>
+         <obj_property name="ObjectShortName">done</obj_property>
+      </wvobject>
+      <wvobject type="array" fp_name="/tb_aes_joint/u_enc/aes_core/state">
+         <obj_property name="ElementShortName">state[2:0]</obj_property>
+         <obj_property name="ObjectShortName">state[2:0]</obj_property>
+      </wvobject>
+      <wvobject type="array" fp_name="/tb_aes_joint/u_enc/aes_core/round_count">
+         <obj_property name="ElementShortName">round_count[3:0]</obj_property>
+         <obj_property name="ObjectShortName">round_count[3:0]</obj_property>
+      </wvobject>
+      <wvobject type="array" fp_name="/tb_aes_joint/u_enc/aes_core/selected_round_key">
+         <obj_property name="ElementShortName">selected_round_key[127:0]</obj_property>
+         <obj_property name="ObjectShortName">selected_round_key[127:0]</obj_property>
+      </wvobject>
+      <wvobject type="array" fp_name="/tb_aes_joint/u_enc/aes_core/state_reg">
+         <obj_property name="ElementShortName">state_reg[127:0]</obj_property>
+         <obj_property name="ObjectShortName">state_reg[127:0]</obj_property>
+         <obj_property name="CustomSignalColor">#00FFFF</obj_property>
+         <obj_property name="UseCustomSignalColor">true</obj_property>
+      </wvobject>
+      <wvobject type="array" fp_name="/tb_aes_joint/u_enc/aes_core/u_round/sub_bytes_out">
+         <obj_property name="ElementShortName">sub_bytes_out[127:0]</obj_property>
+         <obj_property name="ObjectShortName">sub_bytes_out[127:0]</obj_property>
+         <obj_property name="CustomSignalColor">#FFFF00</obj_property>
+         <obj_property name="UseCustomSignalColor">true</obj_property>
+      </wvobject>
+      <wvobject type="array" fp_name="/tb_aes_joint/u_enc/aes_core/u_round/shift_rows_out">
+         <obj_property name="ElementShortName">shift_rows_out[127:0]</obj_property>
+         <obj_property name="ObjectShortName">shift_rows_out[127:0]</obj_property>
+         <obj_property name="CustomSignalColor">#FFA500</obj_property>
+         <obj_property name="UseCustomSignalColor">true</obj_property>
+      </wvobject>
+      <wvobject type="array" fp_name="/tb_aes_joint/u_enc/aes_core/u_round/mix_columns_out">
+         <obj_property name="ElementShortName">mix_columns_out[127:0]</obj_property>
+         <obj_property name="ObjectShortName">mix_columns_out[127:0]</obj_property>
+         <obj_property name="CustomSignalColor">#FF00FF</obj_property>
+         <obj_property name="UseCustomSignalColor">true</obj_property>
+      </wvobject>
+      <wvobject type="array" fp_name="/tb_aes_joint/u_enc/aes_core/u_round/state_out">
+         <obj_property name="ElementShortName">state_out[127:0]</obj_property>
+         <obj_property name="ObjectShortName">state_out[127:0]</obj_property>
+      </wvobject>
+      <wvobject type="array" fp_name="/tb_aes_joint/u_enc/aes_core/ciphertext">
+         <obj_property name="ElementShortName">ciphertext[127:0]</obj_property>
+         <obj_property name="ObjectShortName">ciphertext[127:0]</obj_property>
+      </wvobject>
+   </wvobject>
+   <wvobject type="group" fp_name="group48">
+      <obj_property name="label">Decrypt</obj_property>
+      <obj_property name="DisplayName">label</obj_property>
+      <obj_property name="isExpanded"></obj_property>
+      <wvobject type="logic" fp_name="/tb_aes_joint/u_dec/aes_decrypt_axi_S00_AXI_inst/u_aes_decrypt/start">
+         <obj_property name="ElementShortName">start</obj_property>
+         <obj_property name="ObjectShortName">start</obj_property>
+      </wvobject>
+      <wvobject type="logic" fp_name="/tb_aes_joint/u_dec/aes_decrypt_axi_S00_AXI_inst/u_aes_decrypt/busy">
+         <obj_property name="ElementShortName">busy</obj_property>
+         <obj_property name="ObjectShortName">busy</obj_property>
+      </wvobject>
+      <wvobject type="logic" fp_name="/tb_aes_joint/u_dec/aes_decrypt_axi_S00_AXI_inst/u_aes_decrypt/done">
+         <obj_property name="ElementShortName">done</obj_property>
+         <obj_property name="ObjectShortName">done</obj_property>
+      </wvobject>
+      <wvobject type="array" fp_name="/tb_aes_joint/u_dec/aes_decrypt_axi_S00_AXI_inst/u_aes_decrypt/state">
+         <obj_property name="ElementShortName">state[2:0]</obj_property>
+         <obj_property name="ObjectShortName">state[2:0]</obj_property>
+      </wvobject>
+      <wvobject type="array" fp_name="/tb_aes_joint/u_dec/aes_decrypt_axi_S00_AXI_inst/u_aes_decrypt/key_step_out">
+         <obj_property name="ElementShortName">key_step_out[127:0]</obj_property>
+         <obj_property name="ObjectShortName">key_step_out[127:0]</obj_property>
+      </wvobject>
+      <wvobject type="array" fp_name="/tb_aes_joint/u_dec/aes_decrypt_axi_S00_AXI_inst/u_aes_decrypt/round_cnt">
+         <obj_property name="ElementShortName">round_cnt[3:0]</obj_property>
+         <obj_property name="ObjectShortName">round_cnt[3:0]</obj_property>
+      </wvobject>
+      <wvobject type="array" fp_name="/tb_aes_joint/u_dec/aes_decrypt_axi_S00_AXI_inst/u_aes_decrypt/curr_key">
+         <obj_property name="ElementShortName">curr_key[127:0]</obj_property>
+         <obj_property name="ObjectShortName">curr_key[127:0]</obj_property>
+         <obj_property name="CustomSignalColor">#00FFFF</obj_property>
+         <obj_property name="UseCustomSignalColor">true</obj_property>
+      </wvobject>
+      <wvobject type="array" fp_name="/tb_aes_joint/u_dec/aes_decrypt_axi_S00_AXI_inst/u_aes_decrypt/sub_out">
+         <obj_property name="ElementShortName">sub_out[127:0]</obj_property>
+         <obj_property name="ObjectShortName">sub_out[127:0]</obj_property>
+         <obj_property name="CustomSignalColor">#FF00FF</obj_property>
+         <obj_property name="UseCustomSignalColor">true</obj_property>
+      </wvobject>
+      <wvobject type="array" fp_name="/tb_aes_joint/u_dec/aes_decrypt_axi_S00_AXI_inst/u_aes_decrypt/shift_out">
+         <obj_property name="ElementShortName">shift_out[127:0]</obj_property>
+         <obj_property name="ObjectShortName">shift_out[127:0]</obj_property>
+         <obj_property name="CustomSignalColor">#FFA500</obj_property>
+         <obj_property name="UseCustomSignalColor">true</obj_property>
+      </wvobject>
+      <wvobject type="array" fp_name="/tb_aes_joint/u_dec/aes_decrypt_axi_S00_AXI_inst/u_aes_decrypt/mix_out">
+         <obj_property name="ElementShortName">mix_out[127:0]</obj_property>
+         <obj_property name="ObjectShortName">mix_out[127:0]</obj_property>
+      </wvobject>
+      <wvobject type="array" fp_name="/tb_aes_joint/u_dec/aes_decrypt_axi_S00_AXI_inst/u_aes_decrypt/state_reg">
+         <obj_property name="ElementShortName">state_reg[127:0]</obj_property>
+         <obj_property name="ObjectShortName">state_reg[127:0]</obj_property>
+         <obj_property name="CustomSignalColor">#FFFF00</obj_property>
+         <obj_property name="UseCustomSignalColor">true</obj_property>
+      </wvobject>
+      <wvobject type="array" fp_name="/tb_aes_joint/u_dec/aes_decrypt_axi_S00_AXI_inst/u_aes_decrypt/rk_out">
+         <obj_property name="ElementShortName">rk_out[127:0]</obj_property>
+         <obj_property name="ObjectShortName">rk_out[127:0]</obj_property>
+      </wvobject>
+      <wvobject type="array" fp_name="/tb_aes_joint/u_dec/aes_decrypt_axi_S00_AXI_inst/u_aes_decrypt/dout">
+         <obj_property name="ElementShortName">dout[127:0]</obj_property>
+         <obj_property name="ObjectShortName">dout[127:0]</obj_property>
+      </wvobject>
+   </wvobject>
+</wave_config>
